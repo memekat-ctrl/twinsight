@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "TwinSight synthetic baseline 01",
+  "network_id": "demo-company-01",
+  "snapshot_id": "baseline-01",
+  "snapshot_at": "2026-10-14T09:00:00+03:00",
+  "synthetic": true,
+  "network_folder": "network",
+  "assets_file": "assets.json",
+  "requirements_file": "requirements.json",
+  "evidence_files": [
+    "evidence/services.json",
+    "evidence/interfaces.json"
+  ],
+  "validation_status": "awaiting_live_batfish_validation"
+}

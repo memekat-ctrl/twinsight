@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "asset_id": "web-s",
+      "service": "web",
+      "state": "stopped",
+      "listening": false,
+      "protocol": "TCP",
+      "port": 443,
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "app-s",
+      "service": "application",
+      "state": "running",
+      "listening": true,
+      "protocol": "TCP",
+      "port": 8443,
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "db-s",
+      "service": "database",
+      "state": "running",
+      "listening": true,
+      "protocol": "TCP",
+      "port": 1433,
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    }
+  ]
+}

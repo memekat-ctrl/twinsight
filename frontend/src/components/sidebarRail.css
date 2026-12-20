@@ -1,0 +1,43 @@
+/* Collapsible sidebar. The icon rail only changes --sidebar-width, so the shell's grid column, the main area, the
+   sticky top bar and every sticky bar inside the page reflow together. Wide screens only: the phone strip (≤760px)
+   keeps its own layout, and the toggle is not shown there. */
+.sidebar-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex: none; }
+.sidebar-toggle {
+  display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0;
+  background: none; border: 0; border-radius: var(--radius-control); color: var(--text-muted); cursor: pointer;
+}
+.sidebar-toggle:hover { color: var(--text); background: var(--surface-raised); }
+
+@media (min-width: 761px) {
+  .shell { transition: grid-template-columns 0.2s ease; }
+  .shell .sidebar .nav-label { white-space: nowrap; }
+  .nav-group { position: relative; }
+
+  .shell.sidebar-collapsed { --sidebar-width: 64px; }
+  /* visible overflow lets the Network flyout sit beside the rail; the rail itself is short enough not to scroll */
+  .shell.sidebar-collapsed .sidebar { padding-inline: 9px; overflow: visible; }
+  .shell.sidebar-collapsed .sidebar-head { flex-direction: column; gap: 10px; }   /* the toggle under the koi */
+  .shell.sidebar-collapsed .sidebar .brand-logo { display: flex; justify-content: center; }
+  .shell.sidebar-collapsed .sidebar .brand-logo > span { display: none; }   /* the wordmark; the koi stays */
+  /* labels are hidden visually but not from screen readers; each icon also carries aria-label and a title */
+  .shell.sidebar-collapsed .sidebar .nav-label {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .shell.sidebar-collapsed .sidebar .nav-link { justify-content: center; gap: 0; padding-inline: 0; border-left: 0; }
+  .shell.sidebar-collapsed .sidebar .nav-chevron { display: none; }
+  .shell.sidebar-collapsed .sidebar .nav-group-active { background: var(--surface-raised); }
+
+  /* the Network pages beside the rail, with their names shown */
+  .shell.sidebar-collapsed .sidebar nav .nav-flyout {
+    position: absolute; top: 0; left: calc(100% + 18px); z-index: 45; min-width: 184px; margin: 0; padding: 6px;
+    background: var(--surface-raised); border: 1px solid var(--line); border-radius: var(--radius-control);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.35);
+  }
+  .shell.sidebar-collapsed .sidebar nav .nav-flyout .nav-link { justify-content: flex-start; padding: 9px 12px; }
+  .shell.sidebar-collapsed .sidebar nav .nav-flyout .nav-link:hover { background: var(--surface); }
+  .shell.sidebar-collapsed .sidebar nav .nav-flyout .nav-label {
+    position: static; width: auto; height: auto; overflow: visible; clip: auto;
+  }
+}
+@media (max-width: 760px) { .sidebar-toggle { display: none; } }
+@media (prefers-reduced-motion: reduce) { .shell { transition: none; } }

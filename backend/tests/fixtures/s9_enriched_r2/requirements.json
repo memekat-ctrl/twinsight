@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "scopes": {
+    "external": {
+      "prefix": "203.0.113.0/24"
+    },
+    "it": {
+      "prefix": "10.10.10.0/24"
+    },
+    "hr": {
+      "prefix": "10.10.20.0/24"
+    },
+    "other_it": {
+      "prefix": "10.10.10.0/24",
+      "exclude_ips": [
+        "10.10.10.10"
+      ]
+    },
+    "ext-pc": {
+      "asset_id": "ext-pc",
+      "prefix": "203.0.113.10/32"
+    },
+    "it-pc": {
+      "asset_id": "it-pc",
+      "prefix": "10.10.10.10/32"
+    },
+    "hr-pc": {
+      "asset_id": "hr-pc",
+      "prefix": "10.10.20.10/32"
+    },
+    "app-s": {
+      "asset_id": "app-s",
+      "prefix": "10.10.30.10/32"
+    },
+    "db-s": {
+      "asset_id": "db-s",
+      "prefix": "10.10.40.10/32"
+    },
+    "web-s": {
+      "asset_id": "web-s",
+      "prefix": "10.10.50.10/32"
+    }
+  },
+  "access": [
+    {
+      "id": "REQ-01",
+      "sources": [
+        "external"
+      ],
+      "destinations": [
+        "web-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        443
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "p-fw"
+      ]
+    },
+    {
+      "id": "REQ-02",
+      "sources": [
+        "it"
+      ],
+      "destinations": [
+        "web-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        443
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "i-fw",
+        "p-fw"
+      ]
+    },
+    {
+      "id": "REQ-03",
+      "sources": [
+        "hr"
+      ],
+      "destinations": [
+        "web-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        443
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "i-fw",
+        "p-fw"
+      ]
+    },
+    {
+      "id": "REQ-04",
+      "sources": [
+        "web-s"
+      ],
+      "destinations": [
+        "app-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        8443
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-05",
+      "sources": [
+        "app-s"
+      ],
+      "destinations": [
+        "db-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        1433
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-06",
+      "sources": [
+        "it-pc"
+      ],
+      "destinations": [
+        "app-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        22
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-07",
+      "sources": [
+        "hr"
+      ],
+      "destinations": [
+        "app-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        22
+      ],
+      "expected": "deny",
+      "enforced_by": [
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-08",
+      "sources": [
+        "it",
+        "hr"
+      ],
+      "destinations": [
+        "db-s"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-09",
+      "sources": [
+        "external"
+      ],
+      "destinations": [
+        "app-s",
+        "db-s",
+        "it",
+        "hr"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "sources": [
+        "external",
+        "it",
+        "hr"
+      ],
+      "destinations": [
+        "web-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        22
+      ],
+      "expected": "deny",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "sources": [
+        "web-s"
+      ],
+      "destinations": [
+        "db-s"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "sources": [
+        "it",
+        "hr"
+      ],
+      "destinations": [
+        "external"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        443
+      ],
+      "expected": "allow",
+      "enforced_by": [
+        "i-fw",
+        "p-fw"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "sources": [
+        "web-s"
+      ],
+      "destinations": [
+        "it",
+        "hr"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "sources": [
+        "web-s"
+      ],
+      "destinations": [
+        "app-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        22
+      ],
+      "expected": "deny",
+      "enforced_by": [
+        "p-fw",
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "sources": [
+        "app-s",
+        "db-s"
+      ],
+      "destinations": [
+        "external"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "i-fw",
+        "p-fw"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "sources": [
+        "hr"
+      ],
+      "destinations": [
+        "it"
+      ],
+      "ip_protocols": "any",
+      "destination_ports": "any",
+      "expected": "deny",
+      "enforced_by": [
+        "i-fw"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "sources": [
+        "other_it"
+      ],
+      "destinations": [
+        "app-s"
+      ],
+      "ip_protocols": [
+        "TCP"
+      ],
+      "destination_ports": [
+        22
+      ],
+      "expected": "deny",
+      "enforced_by": [
+        "i-fw"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "SVC-01",
+      "asset_id": "web-s",
+      "service": "web",
+      "protocol": "TCP",
+      "port": 443,
+      "expected_state": "running",
+      "expected_listening": true
+    },
+    {
+      "id": "SVC-02",
+      "asset_id": "app-s",
+      "service": "application",
+      "protocol": "TCP",
+      "port": 8443,
+      "expected_state": "running",
+      "expected_listening": true
+    },
+    {
+      "id": "SVC-03",
+      "asset_id": "db-s",
+      "service": "database",
+      "protocol": "TCP",
+      "port": 1433,
+      "expected_state": "running",
+      "expected_listening": true
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "IF-01",
+      "asset_id": "sw1",
+      "interface": "GigabitEthernet0/24",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    },
+    {
+      "id": "IF-02",
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/24",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    },
+    {
+      "id": "IF-03",
+      "asset_id": "sw3",
+      "interface": "GigabitEthernet0/24",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    },
+    {
+      "id": "IF-04",
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/1",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    },
+    {
+      "id": "IF-05",
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/2",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    },
+    {
+      "id": "IF-06",
+      "asset_id": "sw3",
+      "interface": "GigabitEthernet0/1",
+      "expected_admin_state": "up",
+      "expected_oper_state": "up"
+    }
+  ],
+  "default_new_connection_action": "deny",
+  "notes": [
+    "Requirements are synthetic, not Bapco policies.",
+    "Stateful replies and bidirectional session behavior are not validated by forward tests.",
+    "Any means all IPv4 protocols and applicable ports; sample tests are labelled sample only.",
+    "Administration of WEB-S and DB-S is outside Version 1."
+  ]
+}

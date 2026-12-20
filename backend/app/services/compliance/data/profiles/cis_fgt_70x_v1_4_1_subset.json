@@ -1,0 +1,74 @@
+{
+  "id": "cis-fgt-7.0.x-v1.4.1-subset",
+  "version": 2,
+  "name": "CIS FortiGate 7.0.x v1.4.1 — TwinSight subset (Level 1 and Level 2 items)",
+  "reference": "cis-fortigate-7.0.x-v1.4.1",
+  "applies_to": {
+    "vendor": "fortios",
+    "min_version": "7.2.0",
+    "max_version_exclusive": "7.3.0",
+    "basis": "Supported FortiOS 7.2.x only in this phase. The benchmark names 7.2.0 or above and was tested against 7.2.6; 7.4.x has its own benchmark and is not covered by this profile."
+  },
+  "recommendations": [
+    "2.1.7",
+    "2.1.9",
+    "2.2.2",
+    "2.4.4",
+    "2.4.5",
+    "3.2"
+  ],
+  "criteria": {
+    "2.1.7": {
+      "settings": [
+        "auto-install-config",
+        "auto-install-image"
+      ],
+      "required_value": "disable"
+    },
+    "2.1.9": {
+      "setting": "strong-crypto",
+      "required_value": "enable"
+    },
+    "2.2.2": {
+      "admin_lockout_threshold": 3,
+      "admin_lockout_duration": 900,
+      "basis": "The benchmark audit says both values are 'set at' these numbers. Values weaker than them fail; values stricter than them are reported as Unknown until the organisation decides whether stricter settings count as compliant."
+    },
+    "2.4.4": {
+      "remediation_minutes": 5,
+      "flagged_above_minutes": 15,
+      "basis": "The benchmark audit only says to check the value; its remediation sets 5 minutes and its additional information flags values above 15 minutes. 5 passes, above 15 fails, 6-15 and below 5 are reported as Unknown until the organisation chooses a boundary."
+    },
+    "2.4.5": {
+      "forbidden_access": [
+        "http",
+        "telnet"
+      ],
+      "basis": "An interface with no allowaccess statement in the uploaded text is reported as Unknown: the uploaded configuration is not known to be a complete export."
+    },
+    "3.2": {
+      "service_name": "ALL",
+      "scope": "permitting_in_effect",
+      "permitting_actions": [
+        "accept",
+        "ipsec"
+      ],
+      "deny_actions": [
+        "deny"
+      ],
+      "action_default": "deny",
+      "status_default": "enable",
+      "basis": "TwinSight interpretation of ambiguous benchmark wording (CIS Fortinet FortiGate 7.0.x Benchmark v1.4.1, recommendation 3.2, printed pages 101-102; identical text in the 7.4.x Benchmark v1.0.1): the description speaks of policies in effect and what they are allowing, the rationale of not allowing unauthorised protocols by mistake, the audit's CLI example and the remediation show accept policies, and recommendation 3.3 (printed page 103) itself asks for deny policies on all services; only the audit's GUI sentence is literal. Scope applied: enabled policies that can permit traffic (action accept or ipsec, status enable). Deny rules and disabled policies that name ALL are reported separately as excluded, never counted and never passed. When the export prints no action or status line, the documented firmware default applies (action deny, status enable; see firmware_verification 3.2). Any other action or status value is reported as Unknown. A policy that references a service group containing ALL is reported as Unknown. Deny-all rules are never treated as a weakness by this check."
+    }
+  },
+  "tailoring": {},
+  "firmware_verification": null,
+  "policy_semantics": {
+    "3.2": {
+      "documents": [
+        "https://docs.fortinet.com/document/fortigate/7.2.0/cli-reference/325620"
+      ],
+      "finding": "FortiOS 7.2.0 CLI reference, config firewall policy: action default deny, status default enable"
+    }
+  }
+}

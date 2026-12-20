@@ -1,0 +1,44 @@
+/* Only the chat's own header changes with scroll direction. */
+.chat-page .chat-head {
+  position: sticky;
+  top: calc(var(--sticky-nav-offset, 0px) + var(--topbar-height, 64px));
+  z-index: 25;
+  margin: -8px -8px 0;
+  padding: 8px;
+  background: var(--bg);
+  border-bottom: 1px solid transparent;
+  transition: transform .2s ease, opacity .2s ease, background-color .2s ease, border-color .2s ease;
+}
+.chat-page .chat-head-scrolled {
+  background: rgb(20 21 25 / .92);
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--line);
+}
+.chat-page .chat-head-hidden { transform: translateY(calc(-100% - 2px)); opacity: 0; pointer-events: none; }
+.chat-page .chat-head:focus-within { transform: none; opacity: 1; pointer-events: auto; }
+.chat-page .chat-input { z-index: 20; }
+.chat-page .chat-thread { scroll-margin-top: calc(var(--topbar-height, 64px) + 90px); }
+/* The header is a location strip like the other pages': the full width of the main area, flush under the top bar. */
+.shell .main main .chat-page .chat > .chat-head {
+  margin: 0 calc(-1 * var(--page-gutter));
+  padding: 10px var(--page-gutter);
+}
+/* Everything else is ONE centred column, like a chat app: notices, the conversation and the input share its width. */
+.chat-page .chat > :not(.chat-head) { width: 100%; max-width: 860px; align-self: center; }
+/* The chat fills the main area below the top bar, so the input sits at the bottom of the window (and stays there). */
+.shell .main main .chat-page { padding-bottom: 0; }
+.shell .main main .chat-page .chat { min-height: calc(100vh - var(--topbar-height, 64px)); }
+.chat-page .chat > .chat-input { bottom: 0; padding-bottom: 16px; }
+@media (max-width: 760px) {
+  .chat-page { padding: 18px 12px; }
+  .chat-page .chat-head h1 { font-size: 1.3rem; }
+  .chat-page .chat-head-spacer { display: none; }
+  .chat-page .chat-head { gap: 8px; }
+  .chat-page .chat-msg { max-width: 100%; }
+  .chat-page .chat-input textarea { min-width: 0; }
+  .chat-page .chat-links span { flex-wrap: wrap; }
+  .chat-page .chat-conv-list { left: 0; right: auto; width: min(330px, calc(100vw - 40px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chat-page .chat-head { transition: none; }
+}

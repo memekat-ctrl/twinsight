@@ -1,0 +1,216 @@
+{
+  "id": "cis-fgt-controls-fortios60-v1",
+  "version": 3,
+  "name": "Selected CIS FortiGate controls — FortiOS 6.0.3",
+  "reference": "cis-fortigate-7.0.x-v1.4.1",
+  "applies_to": {
+    "vendor": "fortios",
+    "min_version": "6.0.0",
+    "max_version_exclusive": "6.1.0",
+    "basis": "Selected CIS FortiGate controls applied to FortiOS 6.0.3. Source benchmark targets newer firmware; compatibility verified per supported control."
+  },
+  "firmware_verification": {
+    "firmware": "FortiOS 6.0",
+    "method": "Each control's command syntax, meaning and defaults checked against Fortinet's official FortiOS 6.0 CLI reference and handbook (29 November 2026). Controls not verified are not part of this profile and are listed under not_assessed.",
+    "controls": {
+      "2.1.7": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.0/cli-reference/286082"
+        ],
+        "finding": "config system auto-install with auto-install-config and auto-install-image {enable | disable}: same settings and meaning. No default is stated for 6.0; absent settings stay Unknown."
+      },
+      "2.1.9": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.5/cli-reference/307604"
+        ],
+        "finding": "config system global set strong-crypto {enable | disable}: strong ciphers for HTTPS/SSH/TLS/SSL; default enable."
+      },
+      "2.2.1": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.0/cli-reference/332539"
+        ],
+        "finding": "config system password-policy: status, apply-to {admin-password | ipsec-preshared-key}, minimum-length (8-128, default 8), min-lower/upper-case-letter, min-non-alphanumeric, min-number (0-128, default 0), change-4-characters, expire-status, expire-day (1-999, default 90), reuse-password (default enable; overridden by change-4-characters when both are enabled). Policy disabled by default."
+      },
+      "2.2.2": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.5/cli-reference/307604",
+          "https://docs.fortinet.com/document/fortigate/6.0.0/handbook/295300"
+        ],
+        "finding": "admin-lockout-threshold (1-10, default 3) and admin-lockout-duration (seconds, default 60) in config system global: same settings and meaning."
+      },
+      "2.4.4": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.5/cli-reference/307604"
+        ],
+        "finding": "admintimeout in minutes (range 1-480, default 5) in config system global: same setting and meaning."
+      },
+      "2.4.5": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.0/handbook/909236"
+        ],
+        "finding": "config system interface set allowaccess lists http and telnet among the administrative access options (6.0 also lists capwap): the check for http/telnet applies unchanged."
+      },
+      "3.2": {
+        "status": "verified",
+        "documents": [
+          "https://docs.fortinet.com/document/fortigate/6.0.0/cli-reference/491762",
+          "https://docs.fortinet.com/document/fortigate/6.0.0/cli-reference/70896"
+        ],
+        "finding": "The predefined firewall service named ALL exists; policies reference services by name with set service. FortiOS 6.0.0 CLI reference, config firewall policy: action options accept/deny/ipsec, default value deny; status options enable/disable, default value enable. An exported policy without an action line is therefore a deny policy and one without a status line is in effect."
+      }
+    },
+    "not_assessed": {}
+  },
+  "recommendations": [
+    "2.1.7",
+    "2.1.9",
+    "2.2.1",
+    "2.2.2",
+    "2.4.4",
+    "2.4.5",
+    "3.2"
+  ],
+  "criteria": {
+    "2.1.7": {
+      "settings": [
+        "auto-install-config",
+        "auto-install-image"
+      ],
+      "required_value": "disable"
+    },
+    "2.1.9": {
+      "setting": "strong-crypto",
+      "required_value": "enable"
+    },
+    "2.2.2": {
+      "admin_lockout_threshold": 3,
+      "admin_lockout_duration": 900,
+      "basis": "The benchmark audit says both values are 'set at' these numbers. Values weaker than them fail; values stricter than them are reported as Unknown until the organisation decides whether stricter settings count as compliant."
+    },
+    "2.4.4": {
+      "remediation_minutes": 5,
+      "flagged_above_minutes": 15,
+      "basis": "The benchmark audit only says to check the value; its remediation sets 5 minutes and its additional information flags values above 15 minutes. 5 passes, above 15 fails, 6-15 and below 5 are reported as Unknown until the organisation chooses a boundary."
+    },
+    "2.4.5": {
+      "forbidden_access": [
+        "http",
+        "telnet"
+      ],
+      "basis": "An interface with no allowaccess statement in the uploaded text is reported as Unknown: the uploaded configuration is not known to be a complete export."
+    },
+    "3.2": {
+      "service_name": "ALL",
+      "scope": "permitting_in_effect",
+      "permitting_actions": [
+        "accept",
+        "ipsec"
+      ],
+      "deny_actions": [
+        "deny"
+      ],
+      "action_default": "deny",
+      "status_default": "enable",
+      "basis": "TwinSight interpretation of ambiguous benchmark wording (CIS Fortinet FortiGate 7.0.x Benchmark v1.4.1, recommendation 3.2, printed pages 101-102; identical text in the 7.4.x Benchmark v1.0.1): the description speaks of policies in effect and what they are allowing, the rationale of not allowing unauthorised protocols by mistake, the audit's CLI example and the remediation show accept policies, and recommendation 3.3 (printed page 103) itself asks for deny policies on all services; only the audit's GUI sentence is literal. Scope applied: enabled policies that can permit traffic (action accept or ipsec, status enable). Deny rules and disabled policies that name ALL are reported separately as excluded, never counted and never passed. When the export prints no action or status line, the documented firmware default applies (action deny, status enable; see firmware_verification 3.2). Any other action or status value is reported as Unknown. A policy that references a service group containing ALL is reported as Unknown. Deny-all rules are never treated as a weakness by this check."
+    },
+    "2.2.1": {
+      "settings": {
+        "status": {
+          "value": "enable",
+          "comparison": "exact",
+          "options": [
+            "enable",
+            "disable"
+          ]
+        },
+        "apply-to": {
+          "value": [
+            "admin-password",
+            "ipsec-preshared-key"
+          ],
+          "comparison": "includes_all",
+          "options": [
+            "admin-password",
+            "ipsec-preshared-key"
+          ]
+        },
+        "minimum-length": {
+          "value": 8,
+          "comparison": "at_least",
+          "valid": [
+            8,
+            128
+          ]
+        },
+        "min-lower-case-letter": {
+          "value": 1,
+          "comparison": "at_least",
+          "valid": [
+            0,
+            128
+          ]
+        },
+        "min-upper-case-letter": {
+          "value": 1,
+          "comparison": "at_least",
+          "valid": [
+            0,
+            128
+          ]
+        },
+        "min-non-alphanumeric": {
+          "value": 1,
+          "comparison": "at_least",
+          "valid": [
+            0,
+            128
+          ]
+        },
+        "min-number": {
+          "value": 1,
+          "comparison": "at_least",
+          "valid": [
+            0,
+            128
+          ]
+        },
+        "expire-status": {
+          "value": "enable",
+          "comparison": "exact",
+          "options": [
+            "enable",
+            "disable"
+          ]
+        },
+        "expire-day": {
+          "value": 90,
+          "comparison": "at_most_exact",
+          "valid": [
+            1,
+            999
+          ]
+        },
+        "reuse-password": {
+          "value": "disable",
+          "comparison": "exact",
+          "options": [
+            "enable",
+            "disable"
+          ],
+          "overridden_by": {
+            "setting": "change-4-characters",
+            "value": "enable"
+          }
+        }
+      },
+      "basis": "Title: 'Password Policy' is enabled; the audit shows the current policy and the remediation sets the values used here (printed pages 51-52). status, expire-status and reuse-password are exact. apply-to must include both scopes the remediation sets ('Both'). minimum-length and the four character counts are minimums: larger values meet them. expire-day: 90 meets it, a longer expiry is weaker, a shorter one is not settled by the benchmark and is Unknown. reuse-password enabled while change-4-characters is enabled is Unknown, because FortiOS then applies change-4-characters instead. Missing settings are Unknown; existing passwords are not tested."
+    }
+  },
+  "tailoring": {}
+}

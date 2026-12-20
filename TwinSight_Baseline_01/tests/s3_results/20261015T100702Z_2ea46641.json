@@ -1,0 +1,917 @@
+{
+  "scenario": "S3",
+  "run_id": "20261015T100702Z_2ea46641",
+  "batfish_network": "twinsight_s3_20261015t100702z_2ea46641",
+  "scope": "Exact modelled endpoint forward flows plus THREE other IT source addresses starting at I-FW ingress. Not full-subnet, sessions or live SSH-service proof.",
+  "repair_source": "Hand-built repair control; not an LLM proposal",
+  "snapshots": {
+    "broken": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "flows": [
+        {
+          "label": "REQ-06: IT-PC SSH remains allowed",
+          "src": "10.10.10.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "it-pc",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "PERMIT",
+              "Line_Content": "line:3",
+              "Trace": [
+                "Matched policy named allow-it-admin-app: 50\n  - Matched source address\n    - source IP 10.10.10.10 permitted by address IT-NET\n  - Matched destination address\n    - destination IP 10.10.30.10 permitted by address APP-S\n  - Matched service SSH_22"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-07: HR SSH remains denied",
+          "src": "10.10.20.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "hr-pc",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ]
+        },
+        {
+          "label": "REQ-05: APP-S database access preserved",
+          "src": "10.10.30.10",
+          "dst": "10.10.40.10",
+          "protocol": "TCP",
+          "port": 1433,
+          "start_location": "app-s",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=app-s [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.21",
+          "src": "10.10.10.21",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.21:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.21:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "PERMIT",
+              "Line_Content": "line:3",
+              "Trace": [
+                "Matched policy named allow-it-admin-app: 50\n  - Matched source address\n    - source IP 10.10.10.21 permitted by address IT-NET\n  - Matched destination address\n    - destination IP 10.10.30.10 permitted by address APP-S\n  - Matched service SSH_22"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.50",
+          "src": "10.10.10.50",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.50:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.50:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "PERMIT",
+              "Line_Content": "line:3",
+              "Trace": [
+                "Matched policy named allow-it-admin-app: 50\n  - Matched source address\n    - source IP 10.10.10.50 permitted by address IT-NET\n  - Matched destination address\n    - destination IP 10.10.30.10 permitted by address APP-S\n  - Matched service SSH_22"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.200",
+          "src": "10.10.10.200",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.200:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n2. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.200:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "PERMIT",
+              "Line_Content": "line:3",
+              "Trace": [
+                "Matched policy named allow-it-admin-app: 50\n  - Matched source address\n    - source IP 10.10.10.200 permitted by address IT-NET\n  - Matched destination address\n    - destination IP 10.10.30.10 permitted by address APP-S\n  - Matched service SSH_22"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        }
+      ],
+      "requirement_observation": {
+        "REQ-06": "compare exact IT-PC endpoint result above",
+        "REQ-17": "VIOLATED by sampled allowed sources"
+      }
+    },
+    "fixed": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "flows": [
+        {
+          "label": "REQ-06: IT-PC SSH remains allowed",
+          "src": "10.10.10.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "it-pc",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "PERMIT",
+              "Line_Content": "line:3",
+              "Trace": [
+                "Matched policy named allow-it-admin-app: 50\n  - Matched source address\n    - source IP 10.10.10.10 permitted by address IT-PC\n  - Matched destination address\n    - destination IP 10.10.30.10 permitted by address APP-S\n  - Matched service SSH_22"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-07: HR SSH remains denied",
+          "src": "10.10.20.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "hr-pc",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ]
+        },
+        {
+          "label": "REQ-05: APP-S database access preserved",
+          "src": "10.10.30.10",
+          "dst": "10.10.40.10",
+          "protocol": "TCP",
+          "port": 1433,
+          "start_location": "app-s",
+          "coverage": "modelled endpoint to endpoint",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=app-s [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.21",
+          "src": "10.10.10.21",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.21:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.21:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "DENY",
+              "Line_Content": "line:4",
+              "Trace": [
+                "Default denied cross-zone traffic from vlan10 to vlan30"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.50",
+          "src": "10.10.10.50",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.50:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.50:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "DENY",
+              "Line_Content": "line:4",
+              "Trace": [
+                "Default denied cross-zone traffic from vlan10 to vlan30"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        },
+        {
+          "label": "REQ-17 other IT source 10.10.10.200",
+          "src": "10.10.10.200",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "@enter(i-fw[vlan10])",
+          "coverage": "sample: firewall ingress to destination, not a separately modelled PC path",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.200:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ],
+          "policy_evidence": [
+            {
+              "Node": "i-fw",
+              "Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+              "Flow": "start=i-fw interface=vlan10 [10.10.10.200:49152->10.10.30.10:22 TCP (SYN)]",
+              "Action": "DENY",
+              "Line_Content": "line:4",
+              "Trace": [
+                "Default denied cross-zone traffic from vlan10 to vlan30"
+              ]
+            }
+          ],
+          "policy_check_passed": true
+        }
+      ],
+      "requirement_observation": {
+        "REQ-06": "compare exact IT-PC endpoint result above",
+        "REQ-17": "NO VIOLATION in three tested ingress samples; not full-subnet proof"
+      }
+    }
+  },
+  "passed": true,
+  "baseline_unchanged": true
+}

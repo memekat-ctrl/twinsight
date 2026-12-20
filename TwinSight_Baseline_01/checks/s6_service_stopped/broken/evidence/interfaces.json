@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "asset_id": "sw1",
+      "interface": "GigabitEthernet0/24",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/24",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "sw3",
+      "interface": "GigabitEthernet0/24",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/1",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "sw2",
+      "interface": "GigabitEthernet0/2",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    },
+    {
+      "asset_id": "sw3",
+      "interface": "GigabitEthernet0/1",
+      "admin_state": "up",
+      "oper_state": "up",
+      "observed_at": "2026-10-14T09:00:00+03:00",
+      "source": "synthetic_fixture",
+      "synthetic": true
+    }
+  ]
+}

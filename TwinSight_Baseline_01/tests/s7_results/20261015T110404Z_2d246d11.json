@@ -1,0 +1,3332 @@
+{
+  "scenario": "S7",
+  "run_id": "20261015T110404Z_2d246d11",
+  "batfish_network": "twinsight_s7_20261015t110404z_2d246d11",
+  "scope": "Selected modelled forward flows, trunk and inferred-link evidence. No live link/service health, session or full-subnet proof.",
+  "repair_source": "Hand-built no-shutdown repair control; not an LLM proposal",
+  "snapshots": {
+    "broken": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "interfaces": [
+        {
+          "Interface": "app-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.30.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.30.10/24",
+          "Primary_Network": "10.10.30.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "db-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": false,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.40.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "Neighbor interface is down",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.40.10/24",
+          "Primary_Network": "10.10.40.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "203.0.113.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "203.0.113.10/24",
+          "Primary_Network": "203.0.113.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "hr-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.20.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.20.10/24",
+          "Primary_Network": "10.10.20.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.6/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port1~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.6/30",
+          "Primary_Network": "10.0.0.4/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port2~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port3~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan10]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.10.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 10,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan10~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.10.1/24",
+          "Primary_Network": "10.10.10.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan20]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.20.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 20,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan20~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.20.1/24",
+          "Primary_Network": "10.10.20.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan30]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.30.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 30,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.30.1/24",
+          "Primary_Network": "10.10.30.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan40]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.40.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 40,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan40~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.40.1/24",
+          "Primary_Network": "10.10.40.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "it-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.10.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.10.10/24",
+          "Primary_Network": "10.10.10.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.2/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port1~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.2/30",
+          "Primary_Network": "10.0.0.0/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.5/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port2~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.5/30",
+          "Primary_Network": "10.0.0.4/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.50.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port3~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.50.1/24",
+          "Primary_Network": "10.10.50.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "203.0.113.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "EXT-PC network",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "203.0.113.1/24",
+          "Primary_Network": "203.0.113.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.1/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "P-FW port1",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.1/30",
+          "Primary_Network": "10.0.0.0/30",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Access_VLAN": 10,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "IT-PC",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Access_VLAN": 20,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/2"
+          ],
+          "Description": "HR-PC",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/24]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "10,20",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": 1,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "TRUNK",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Access_VLAN": 30,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "APP-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Access_VLAN": 40,
+          "Active": false,
+          "Admin_Up": false,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/2"
+          ],
+          "Description": "DB-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "Administratively down",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/24]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "30,40",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": 1,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "TRUNK",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Access_VLAN": 50,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "WEB-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/24]",
+          "Access_VLAN": 50,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "web-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.50.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.50.10/24",
+          "Primary_Network": "10.10.50.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        }
+      ],
+      "switched_vlans": [
+        {
+          "Node": "sw1",
+          "VLAN_ID": 10,
+          "Interfaces": [
+            "sw1[GigabitEthernet0/1]",
+            "sw1[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw2",
+          "VLAN_ID": 30,
+          "Interfaces": [
+            "sw2[GigabitEthernet0/1]",
+            "sw2[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw2",
+          "VLAN_ID": 40,
+          "Interfaces": [
+            "sw2[GigabitEthernet0/2]",
+            "sw2[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw1",
+          "VLAN_ID": 20,
+          "Interfaces": [
+            "sw1[GigabitEthernet0/2]",
+            "sw1[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw3",
+          "VLAN_ID": 50,
+          "Interfaces": [
+            "sw3[GigabitEthernet0/1]",
+            "sw3[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        }
+      ],
+      "layer3_edges": [
+        {
+          "Interface": "app-s[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.30.10"
+          ],
+          "Remote_Interface": "i-fw[vlan30]",
+          "Remote_IPs": [
+            "10.10.30.1"
+          ]
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "203.0.113.10"
+          ],
+          "Remote_Interface": "rt1[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "203.0.113.1"
+          ]
+        },
+        {
+          "Interface": "hr-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.20.10"
+          ],
+          "Remote_Interface": "i-fw[vlan20]",
+          "Remote_IPs": [
+            "10.10.20.1"
+          ]
+        },
+        {
+          "Interface": "i-fw[port1]",
+          "IPs": [
+            "10.0.0.6"
+          ],
+          "Remote_Interface": "p-fw[port2]",
+          "Remote_IPs": [
+            "10.0.0.5"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan10]",
+          "IPs": [
+            "10.10.10.1"
+          ],
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.10.10"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan20]",
+          "IPs": [
+            "10.10.20.1"
+          ],
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.20.10"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan30]",
+          "IPs": [
+            "10.10.30.1"
+          ],
+          "Remote_Interface": "app-s[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.30.10"
+          ]
+        },
+        {
+          "Interface": "it-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.10.10"
+          ],
+          "Remote_Interface": "i-fw[vlan10]",
+          "Remote_IPs": [
+            "10.10.10.1"
+          ]
+        },
+        {
+          "Interface": "p-fw[port1]",
+          "IPs": [
+            "10.0.0.2"
+          ],
+          "Remote_Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_IPs": [
+            "10.0.0.1"
+          ]
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "IPs": [
+            "10.0.0.5"
+          ],
+          "Remote_Interface": "i-fw[port1]",
+          "Remote_IPs": [
+            "10.0.0.6"
+          ]
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "IPs": [
+            "10.10.50.1"
+          ],
+          "Remote_Interface": "web-s[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.50.10"
+          ]
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/0]",
+          "IPs": [
+            "203.0.113.1"
+          ],
+          "Remote_Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "203.0.113.10"
+          ]
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "IPs": [
+            "10.0.0.1"
+          ],
+          "Remote_Interface": "p-fw[port1]",
+          "Remote_IPs": [
+            "10.0.0.2"
+          ]
+        },
+        {
+          "Interface": "web-s[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.50.10"
+          ],
+          "Remote_Interface": "p-fw[port3]",
+          "Remote_IPs": [
+            "10.10.50.1"
+          ]
+        }
+      ],
+      "db_port_configuration_block": "interface GigabitEthernet0/2\n description DB-S\n switchport mode access\n switchport access vlan 40\n shutdown\n",
+      "configuration_command_confirmed": true,
+      "link_checks": {
+        "trunk_vlans": [
+          30,
+          40
+        ],
+        "trunk_active_and_expected_vlans": true,
+        "db_access_port_expected_state_vlan40": true,
+        "expected_db_port_active": false,
+        "observed_admin_up": false,
+        "observed_active": false,
+        "i_fw_to_db_l3_link_present": false,
+        "expected_l3_link_present": false,
+        "matching_edges": []
+      },
+      "flows": [
+        {
+          "label": "REQ-05 APP-S -> DB-S",
+          "src": "10.10.30.10",
+          "dst": "10.10.40.10",
+          "protocol": "TCP",
+          "port": 1433,
+          "start_location": "app-s",
+          "expected": "NEIGHBOR_UNREACHABLE",
+          "actual": [
+            "NEIGHBOR_UNREACHABLE"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=app-s [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+              "Traces": [
+                "NEIGHBOR_UNREACHABLE\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n  NEIGHBOR_UNREACHABLE(Output Interface: vlan40, Resolved Next Hop IP: 10.10.40.10)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "NEIGHBOR_UNREACHABLE\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n  NEIGHBOR_UNREACHABLE(Output Interface: vlan40, Resolved Next Hop IP: 10.10.40.10)"
+          ]
+        },
+        {
+          "label": "REQ-04 WEB-S -> APP-S",
+          "src": "10.10.50.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 8443,
+          "start_location": "web-s",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=web-s [10.10.50.10:49152->10.10.30.10:8443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  PERMITTED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port2)\n3. node: i-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n4. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  PERMITTED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port2)\n3. node: i-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n4. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-06 IT-PC -> APP-S SSH",
+          "src": "10.10.10.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "it-pc",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-07 HR-PC -> APP-S SSH",
+          "src": "10.10.20.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "hr-pc",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ]
+        }
+      ],
+      "policy_evidence": [
+        {
+          "Node": "i-fw",
+          "Filter_Name": "interface~vlan40~OUTGOING_FILTER",
+          "Flow": "start=i-fw interface=vlan30 [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+          "Action": "PERMIT",
+          "Line_Content": "line:7",
+          "Trace": [
+            "Matched policy named allow-app-db: 40\n  - Matched source address\n    - source IP 10.10.30.10 permitted by address APP-S\n  - Matched destination address\n    - destination IP 10.10.40.10 permitted by address DB-S\n  - Matched service SQL_1433"
+          ]
+        }
+      ],
+      "policy_40_still_permits": true,
+      "supported_observation": "SW2 Gi0/2 is administratively shut down in the config and inactive in the model; trunk VLAN 40 is present, but the I-FW-to-DB inferred link is absent and the permitted flow cannot reach DB-S."
+    },
+    "fixed": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "interfaces": [
+        {
+          "Interface": "app-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.30.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.30.10/24",
+          "Primary_Network": "10.10.30.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "db-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.40.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.40.10/24",
+          "Primary_Network": "10.10.40.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "203.0.113.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "203.0.113.10/24",
+          "Primary_Network": "203.0.113.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "hr-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.20.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.20.10/24",
+          "Primary_Network": "10.10.20.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.6/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port1~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.6/30",
+          "Primary_Network": "10.0.0.4/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port2~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port3~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan10]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.10.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 10,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan10~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.10.1/24",
+          "Primary_Network": "10.10.10.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan20]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.20.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 20,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan20~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.20.1/24",
+          "Primary_Network": "10.10.20.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan30]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.30.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 30,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan30~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.30.1/24",
+          "Primary_Network": "10.10.30.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "i-fw[vlan40]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.40.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": null,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": 40,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~vlan40~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.40.1/24",
+          "Primary_Network": "10.10.40.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "it-pc[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.10.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.10.10/24",
+          "Primary_Network": "10.10.10.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.2/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port1~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.2/30",
+          "Primary_Network": "10.0.0.0/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.5/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port2~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.5/30",
+          "Primary_Network": "10.0.0.4/30",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.50.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 10000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [],
+          "Description": null,
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": "interface~port3~OUTGOING_FILTER",
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.50.1/24",
+          "Primary_Network": "10.10.50.0/24",
+          "Proxy_ARP": false,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 10000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "root:0",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "203.0.113.1/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "EXT-PC network",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "203.0.113.1/24",
+          "Primary_Network": "203.0.113.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.0.0.1/30"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "P-FW port1",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.0.0.1/30",
+          "Primary_Network": "10.0.0.0/30",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Access_VLAN": 10,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "IT-PC",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Access_VLAN": 20,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/2"
+          ],
+          "Description": "HR-PC",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/24]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "10,20",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": 1,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "TRUNK",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Access_VLAN": 30,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "APP-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Access_VLAN": 40,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/2"
+          ],
+          "Description": "DB-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/24]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "30,40",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": 1,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "TRUNK",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Access_VLAN": 50,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/1"
+          ],
+          "Description": "WEB-S",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/24]",
+          "Access_VLAN": 50,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/24"
+          ],
+          "Description": "Firewall uplink",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": null,
+          "Primary_Network": null,
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": true,
+          "Switchport_Mode": "ACCESS",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        },
+        {
+          "Interface": "web-s[GigabitEthernet0/0]",
+          "Access_VLAN": null,
+          "Active": true,
+          "Admin_Up": true,
+          "All_Prefixes": [
+            "10.10.50.10/24"
+          ],
+          "Allowed_VLANs": "",
+          "Auto_State_VLAN": true,
+          "Bandwidth": 1000000000.0,
+          "Blacklisted": false,
+          "Channel_Group": null,
+          "Channel_Group_Members": [],
+          "DHCP_Relay_Addresses": [],
+          "Declared_Names": [
+            "GigabitEthernet0/0"
+          ],
+          "Description": "Synthetic endpoint stand-in",
+          "Encapsulation_VLAN": null,
+          "HSRP_Groups": [],
+          "HSRP_Version": null,
+          "Inactive_Reason": "",
+          "Incoming_Filter_Name": null,
+          "MLAG_ID": null,
+          "MTU": 1500,
+          "Native_VLAN": null,
+          "Outgoing_Filter_Name": null,
+          "PBR_Policy_Name": null,
+          "Primary_Address": "10.10.50.10/24",
+          "Primary_Network": "10.10.50.0/24",
+          "Proxy_ARP": true,
+          "Rip_Enabled": false,
+          "Rip_Passive": false,
+          "Spanning_Tree_Portfast": false,
+          "Speed": 1000000000.0,
+          "Switchport": false,
+          "Switchport_Mode": "NONE",
+          "Switchport_Trunk_Encapsulation": "DOT1Q",
+          "VRF": "default",
+          "VRRP_Groups": [],
+          "Zone_Name": null
+        }
+      ],
+      "switched_vlans": [
+        {
+          "Node": "sw1",
+          "VLAN_ID": 10,
+          "Interfaces": [
+            "sw1[GigabitEthernet0/1]",
+            "sw1[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw2",
+          "VLAN_ID": 30,
+          "Interfaces": [
+            "sw2[GigabitEthernet0/1]",
+            "sw2[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw2",
+          "VLAN_ID": 40,
+          "Interfaces": [
+            "sw2[GigabitEthernet0/2]",
+            "sw2[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw1",
+          "VLAN_ID": 20,
+          "Interfaces": [
+            "sw1[GigabitEthernet0/2]",
+            "sw1[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        },
+        {
+          "Node": "sw3",
+          "VLAN_ID": 50,
+          "Interfaces": [
+            "sw3[GigabitEthernet0/1]",
+            "sw3[GigabitEthernet0/24]"
+          ],
+          "VXLAN_VNI": null
+        }
+      ],
+      "layer3_edges": [
+        {
+          "Interface": "app-s[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.30.10"
+          ],
+          "Remote_Interface": "i-fw[vlan30]",
+          "Remote_IPs": [
+            "10.10.30.1"
+          ]
+        },
+        {
+          "Interface": "db-s[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.40.10"
+          ],
+          "Remote_Interface": "i-fw[vlan40]",
+          "Remote_IPs": [
+            "10.10.40.1"
+          ]
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "203.0.113.10"
+          ],
+          "Remote_Interface": "rt1[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "203.0.113.1"
+          ]
+        },
+        {
+          "Interface": "hr-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.20.10"
+          ],
+          "Remote_Interface": "i-fw[vlan20]",
+          "Remote_IPs": [
+            "10.10.20.1"
+          ]
+        },
+        {
+          "Interface": "i-fw[port1]",
+          "IPs": [
+            "10.0.0.6"
+          ],
+          "Remote_Interface": "p-fw[port2]",
+          "Remote_IPs": [
+            "10.0.0.5"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan10]",
+          "IPs": [
+            "10.10.10.1"
+          ],
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.10.10"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan20]",
+          "IPs": [
+            "10.10.20.1"
+          ],
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.20.10"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan30]",
+          "IPs": [
+            "10.10.30.1"
+          ],
+          "Remote_Interface": "app-s[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.30.10"
+          ]
+        },
+        {
+          "Interface": "i-fw[vlan40]",
+          "IPs": [
+            "10.10.40.1"
+          ],
+          "Remote_Interface": "db-s[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.40.10"
+          ]
+        },
+        {
+          "Interface": "it-pc[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.10.10"
+          ],
+          "Remote_Interface": "i-fw[vlan10]",
+          "Remote_IPs": [
+            "10.10.10.1"
+          ]
+        },
+        {
+          "Interface": "p-fw[port1]",
+          "IPs": [
+            "10.0.0.2"
+          ],
+          "Remote_Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_IPs": [
+            "10.0.0.1"
+          ]
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "IPs": [
+            "10.0.0.5"
+          ],
+          "Remote_Interface": "i-fw[port1]",
+          "Remote_IPs": [
+            "10.0.0.6"
+          ]
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "IPs": [
+            "10.10.50.1"
+          ],
+          "Remote_Interface": "web-s[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "10.10.50.10"
+          ]
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/0]",
+          "IPs": [
+            "203.0.113.1"
+          ],
+          "Remote_Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_IPs": [
+            "203.0.113.10"
+          ]
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "IPs": [
+            "10.0.0.1"
+          ],
+          "Remote_Interface": "p-fw[port1]",
+          "Remote_IPs": [
+            "10.0.0.2"
+          ]
+        },
+        {
+          "Interface": "web-s[GigabitEthernet0/0]",
+          "IPs": [
+            "10.10.50.10"
+          ],
+          "Remote_Interface": "p-fw[port3]",
+          "Remote_IPs": [
+            "10.10.50.1"
+          ]
+        }
+      ],
+      "db_port_configuration_block": "interface GigabitEthernet0/2\n description DB-S\n switchport mode access\n switchport access vlan 40\n no shutdown\n",
+      "configuration_command_confirmed": true,
+      "link_checks": {
+        "trunk_vlans": [
+          30,
+          40
+        ],
+        "trunk_active_and_expected_vlans": true,
+        "db_access_port_expected_state_vlan40": true,
+        "expected_db_port_active": true,
+        "observed_admin_up": true,
+        "observed_active": true,
+        "i_fw_to_db_l3_link_present": true,
+        "expected_l3_link_present": true,
+        "matching_edges": [
+          {
+            "Interface": "db-s[GigabitEthernet0/0]",
+            "IPs": [
+              "10.10.40.10"
+            ],
+            "Remote_Interface": "i-fw[vlan40]",
+            "Remote_IPs": [
+              "10.10.40.1"
+            ]
+          },
+          {
+            "Interface": "i-fw[vlan40]",
+            "IPs": [
+              "10.10.40.1"
+            ],
+            "Remote_Interface": "db-s[GigabitEthernet0/0]",
+            "Remote_IPs": [
+              "10.10.40.10"
+            ]
+          }
+        ]
+      },
+      "flows": [
+        {
+          "label": "REQ-05 APP-S -> DB-S",
+          "src": "10.10.30.10",
+          "dst": "10.10.40.10",
+          "protocol": "TCP",
+          "port": 1433,
+          "start_location": "app-s",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=app-s [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-04 WEB-S -> APP-S",
+          "src": "10.10.50.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 8443,
+          "start_location": "web-s",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=web-s [10.10.50.10:49152->10.10.30.10:8443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  PERMITTED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port2)\n3. node: i-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n4. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  PERMITTED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port2)\n3. node: i-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n4. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-06 IT-PC -> APP-S SSH",
+          "src": "10.10.10.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "it-pc",
+          "expected": "ACCEPTED",
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "label": "REQ-07 HR-PC -> APP-S SSH",
+          "src": "10.10.20.10",
+          "dst": "10.10.30.10",
+          "protocol": "TCP",
+          "port": 22,
+          "start_location": "hr-pc",
+          "expected": "DENIED_OUT",
+          "actual": [
+            "DENIED_OUT"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.30.10:22 TCP (SYN)]",
+              "Traces": [
+                "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+          ]
+        }
+      ],
+      "policy_evidence": [
+        {
+          "Node": "i-fw",
+          "Filter_Name": "interface~vlan40~OUTGOING_FILTER",
+          "Flow": "start=i-fw interface=vlan30 [10.10.30.10:49152->10.10.40.10:1433 TCP (SYN)]",
+          "Action": "PERMIT",
+          "Line_Content": "line:7",
+          "Trace": [
+            "Matched policy named allow-app-db: 40\n  - Matched source address\n    - source IP 10.10.30.10 permitted by address APP-S\n  - Matched destination address\n    - destination IP 10.10.40.10 permitted by address DB-S\n  - Matched service SQL_1433"
+          ]
+        }
+      ],
+      "policy_40_still_permits": true,
+      "supported_observation": "Restoring no shutdown on SW2 Gi0/2 makes the port active, restores the inferred I-FW-to-DB link and APP-S reaches DB-S."
+    }
+  },
+  "passed": true,
+  "baseline_unchanged": true
+}

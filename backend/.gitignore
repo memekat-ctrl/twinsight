@@ -1,0 +1,8 @@
+# Secrets and local settings
+.env
+# Runtime data: database, uploads, candidate copies
+data/
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/

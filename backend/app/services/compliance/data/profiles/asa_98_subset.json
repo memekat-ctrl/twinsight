@@ -1,0 +1,85 @@
+{
+  "id": "cis-asa-98-v1.1.0-subset",
+  "version": 1,
+  "name": "Cisco ASA 9.8 \u2014 CIS subset, 8 checks",
+  "reference": "cis-asa-9x-v1.1.0",
+  "applies_to": {
+    "vendor": "asa",
+    "min_version": "9.8.0",
+    "max_version_exclusive": "9.9.0",
+    "basis": "Benchmark tested against ASA 9.8(4); selected configuration-text checks only, not full certification. Draft: criteria, thresholds and page references are pending review against the benchmark document; do not rely on these results until that review is complete."
+  },
+  "recommendations": [
+    "1.1.4",
+    "1.4.1.1",
+    "1.6.2",
+    "1.6.4",
+    "1.8.1",
+    "1.8.2",
+    "1.10.1",
+    "1.10.6"
+  ],
+  "criteria": {
+    "1.1.4": {
+      "command": "service password-recovery",
+      "kind": "toggle",
+      "description": "Password recovery disabled",
+      "negative": true
+    },
+    "1.4.1.1": {
+      "command": "aaa local authentication attempts max-fail",
+      "kind": "number",
+      "description": "Local authentication failure limit: 1\u20133",
+      "min": 1,
+      "max": 3,
+      "valid_min": 1,
+      "valid_max": 16
+    },
+    "1.6.2": {
+      "command": "ssh version",
+      "kind": "number",
+      "description": "SSH version 2: 2\u20132",
+      "min": 2,
+      "max": 2,
+      "valid_min": 1,
+      "valid_max": 2
+    },
+    "1.6.4": {
+      "command": "ssh scopy enable",
+      "kind": "toggle",
+      "description": "Secure copy enabled",
+      "negative": false
+    },
+    "1.8.1": {
+      "command": "console timeout",
+      "kind": "number",
+      "description": "Console idle timeout: 1\u20135",
+      "min": 1,
+      "max": 5,
+      "valid_min": 0,
+      "valid_max": 60
+    },
+    "1.8.2": {
+      "command": "ssh timeout",
+      "kind": "number",
+      "description": "SSH idle timeout: 1\u20135",
+      "min": 1,
+      "max": 5,
+      "valid_min": 1,
+      "valid_max": 60
+    },
+    "1.10.1": {
+      "command": "logging enable",
+      "kind": "toggle",
+      "description": "Logging enabled",
+      "negative": false
+    },
+    "1.10.6": {
+      "command": "logging timestamp",
+      "kind": "toggle",
+      "description": "Log timestamps enabled",
+      "negative": false
+    }
+  },
+  "tailoring": {}
+}

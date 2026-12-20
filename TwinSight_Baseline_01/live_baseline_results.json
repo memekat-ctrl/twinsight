@@ -1,0 +1,1170 @@
+{
+  "mode": "baseline",
+  "results": [
+    {
+      "snapshot": "full-baseline",
+      "question": "fileParseStatus",
+      "rows": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ]
+    },
+    {
+      "snapshot": "full-baseline",
+      "question": "parseWarning",
+      "rows": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ]
+    },
+    {
+      "snapshot": "full-baseline",
+      "question": "initIssues",
+      "rows": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ]
+    },
+    {
+      "snapshot": "full-baseline",
+      "question": "userProvidedLayer1Edges",
+      "rows": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.50.10 TCP/443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.50.10 TCP/443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.50.10 TCP/443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.30.10 TCP/8443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  PERMITTED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port2)\n3. node: i-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n4. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 10.10.40.10 TCP/1433",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  PERMITTED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan40)\n3. node: db-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.30.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  PERMITTED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan30)\n3. node: app-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.30.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 203.0.113.10 TCP/443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.1)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n4. node: rt1\n  RECEIVED(GigabitEthernet0/1)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0, Routes: [connected (Network: 203.0.113.0/24, Next Hop: interface GigabitEthernet0/0)])\n  TRANSMITTED(GigabitEthernet0/0)\n5. node: ext-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 203.0.113.10 TCP/443",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.1)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n4. node: rt1\n  RECEIVED(GigabitEthernet0/1)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0, Routes: [connected (Network: 203.0.113.0/24, Next Hop: interface GigabitEthernet0/0)])\n  TRANSMITTED(GigabitEthernet0/0)\n5. node: ext-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.40.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.40.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.40.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.40.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.40.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.40.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.40.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.40.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.40.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.40.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan40, Routes: [connected (Network: 10.10.40.0/24, Next Hop: interface vlan40)])\n  DENIED(interface~vlan40~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.30.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.30.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.30.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.30.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.30.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.40.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.40.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.40.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.40.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.40.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.10.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.10.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.10.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.10.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.10.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.20.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.20.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.20.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.20.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.20.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.40.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.40.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.40.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.40.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.40.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.40.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.10.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.10.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.10.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.10.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.10.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.10.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.20.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.20.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.20.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.20.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.20.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.20.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 203.0.113.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 203.0.113.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 203.0.113.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 203.0.113.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.30.10 -> 203.0.113.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: app-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.30.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.30.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan30)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.40.10 -> 203.0.113.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: db-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.40.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.40.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan40)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.40.10 -> 203.0.113.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: db-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.40.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.40.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan40)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.40.10 -> 203.0.113.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: db-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.40.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.40.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan40)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.40.10 -> 203.0.113.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: db-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.40.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.40.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan40)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.40.10 -> 203.0.113.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: db-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.40.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.40.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan40)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.10.10 TCP/22",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan10, Routes: [connected (Network: 10.10.10.0/24, Next Hop: interface vlan10)])\n  DENIED(interface~vlan10~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.10.10 TCP/443",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan10, Routes: [connected (Network: 10.10.10.0/24, Next Hop: interface vlan10)])\n  DENIED(interface~vlan10~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.10.10 TCP/1433",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan10, Routes: [connected (Network: 10.10.10.0/24, Next Hop: interface vlan10)])\n  DENIED(interface~vlan10~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.10.10 UDP/53",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan10, Routes: [connected (Network: 10.10.10.0/24, Next Hop: interface vlan10)])\n  DENIED(interface~vlan10~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.10.10 ICMP/-",
+      "coverage": "sample only: selected hosts/protocols/ports",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: vlan10, Routes: [connected (Network: 10.10.10.0/24, Next Hop: interface vlan10)])\n  DENIED(interface~vlan10~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 203.0.113.10 -> 10.10.50.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  DENIED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.10 -> 10.10.50.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.20.10 -> 10.10.50.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  DENIED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.50.10 -> 10.10.30.10 TCP/22",
+      "coverage": "exact modeled endpoint flow",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: web-s\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.50.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.50.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: p-fw\n  RECEIVED(port3)\n  FORWARDED(Forwarded out interface: port2 with resolved next-hop IP: 10.0.0.6, Routes: [static (Network: 10.10.30.0/24, Next Hop: interface port2 ip 10.0.0.6)])\n  DENIED(interface~port2~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.21 -> 10.10.30.10 TCP/22",
+      "coverage": "sample of other IT addresses; starts at firewall ingress",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.50 -> 10.10.30.10 TCP/22",
+      "coverage": "sample of other IT addresses; starts at firewall ingress",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "full-baseline: 10.10.10.200 -> 10.10.30.10 TCP/22",
+      "coverage": "sample of other IT addresses; starts at firewall ingress",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan30, Routes: [connected (Network: 10.10.30.0/24, Next Hop: interface vlan30)])\n  DENIED(interface~vlan30~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    }
+  ],
+  "failed_checks": []
+}

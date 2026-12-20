@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "TwinSight S9 + synthetic compliance settings (FortiOS 7.2.6)",
+  "network_id": "demo-company-01",
+  "snapshot_id": "s9-compliance-fortios-7-2-6",
+  "snapshot_at": "2026-11-22T00:00:00+03:00",
+  "synthetic": true,
+  "network_folder": "network",
+  "assets_file": "assets.json",
+  "requirements_file": "requirements.json",
+  "evidence_files": [
+    "evidence/services.json",
+    "evidence/interfaces.json"
+  ],
+  "validation_status": "synthetic_fixture_validation_in_separate_report"
+}

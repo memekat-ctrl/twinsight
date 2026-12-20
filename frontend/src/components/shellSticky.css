@@ -1,0 +1,12 @@
+/* Shared navigation stays visible while the document scrolls. */
+.shell { --sticky-nav-offset: 0px; }
+.shell .sidebar { position: sticky; top: 0; height: 100dvh; align-self: start; overflow-y: auto; z-index: 40; }
+.shell .topbar { position: sticky; top: var(--sticky-nav-offset); z-index: 35; }
+@media (max-width: 760px) {
+  .shell { grid-template-columns: minmax(0, 1fr); --sticky-nav-offset: var(--nav-height, 62px); }
+  .shell .sidebar { height: auto; min-width: 0; overflow: hidden; }
+  .shell .sidebar nav { flex: 1; min-width: 0; overflow-x: auto; }
+  .shell .nav-link { position: relative; }
+  .shell .topbar { flex-wrap: wrap; gap: 8px; padding: 10px 12px; }
+  .shell .snapshot-select { width: 100%; max-width: 100%; min-width: 0; }
+}

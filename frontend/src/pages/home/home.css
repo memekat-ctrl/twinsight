@@ -1,0 +1,233 @@
+/* Home only. Overview layout (phase 4, approved by Maria): one compact stepper, the results strip, the map beside the
+   latest findings, then the package check and analysis cards. Compact drop zone and plain fact rows as before (no
+   oversized upload area, no tinted cards). Simulation Lab keeps its separate step cards (.guide in app.css). */
+
+/* Section order: progress first, then the welcome (empty workspace only), upload, results, map + findings, cards. */
+.home-page .home-workspace { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.home-page .home-workspace > .home-stepper { order: 0; }
+.home-page .home-workspace > .home-welcome { order: 1; }
+.home-page .home-workspace > .home-upload-row { order: 2; }
+.home-page .home-workspace > .results, .home-page .home-workspace > .results-pending { order: 3; }
+.home-page .home-workspace > .home-row { order: 4; }
+.home-page .home-workspace > .home-grid { order: 5; }
+
+/* The stepper: four steps in one row joined by a line; small markers; the current step in the accent colour. */
+.home-page .home-stepper {
+  list-style: none; margin: 0; padding: 8px 16px; display: flex; align-items: center; gap: 0; min-width: 0;
+  border: 1px solid var(--line); border-radius: var(--radius-panel); background: var(--surface);
+}
+.home-page .stepper-step { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 10px; }
+.home-page .stepper-step:last-child { flex: 0 1 auto; }
+.home-page .stepper-step:not(:last-child)::after {
+  content: ""; flex: 1 1 24px; min-width: 16px; height: 2px; margin: 0 14px; border-radius: 1px; background: var(--line);
+}
+.home-page .stepper-step.step-done:not(:last-child)::after { background: var(--pass); opacity: 0.55; }
+.home-page .stepper-num {
+  flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 700; font-size: 13px; border: 1px solid var(--line); color: var(--text-muted);
+}
+.home-page .step-done .stepper-num { background: var(--pass); border-color: var(--pass); color: var(--on-accent); }
+.home-page .step-current .stepper-num { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.home-page .step-problem .stepper-num { background: var(--fail); border-color: var(--fail); color: var(--on-accent); }
+/* text keeps whole words (it never shrinks below its longest word); the connecting line gives way first */
+.home-page .stepper-text { flex: 0 1 auto; line-height: 1.25; }
+.home-page .stepper-text strong { font-size: 14px; }
+.home-page .step-current .stepper-text strong { color: var(--accent); }
+.home-page .step-problem .stepper-text strong { color: var(--fail); }
+.home-page .stepper-text small { display: block; color: var(--text-muted); font-size: 12px; }
+@media (max-width: 1100px) { .home-page .stepper-step:not(:last-child)::after { margin: 0 8px; min-width: 10px; } }
+/* The upload card keeps the compact two-column grid width (not a full-width banner). */
+.home-page .home-upload-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px; align-items: start; min-width: 0; }
+
+/* Activity only while something is happening: a spinner on the running step and animated dots. */
+.home-page .step-running .stepper-num { position: relative; }
+.home-page .step-running .stepper-num::after {
+  content: ""; position: absolute; inset: -4px; border: 2px solid transparent; border-top-color: var(--accent);
+  border-right-color: var(--accent); border-radius: 50%; animation: home-spin 1s linear infinite;
+}
+.home-page .home-ellipsis { display: inline-block; animation: home-pulse 1.2s ease-in-out infinite; }
+
+.home-page .analysis-loading {
+  height: 6px;
+  margin-block: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgb(var(--accent-rgb) / 0.18);
+}
+.home-page .analysis-loading::after {
+  content: "";
+  display: block;
+  width: 32%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  animation: home-analysis-sweep 1.5s ease-in-out infinite;
+}
+
+/* First arrival: the welcome is centred in whatever main area is left under the Overview heading — no card, no strip,
+   no drop zone; one lilac button that opens the same picker. The page grows to fill the main column so the centring
+   is vertical as well as horizontal; the strip (once an upload starts) stays at the top and the welcome centres in
+   the space below it. */
+.main > main:has(> .home-page.is-welcome) { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.home-page.is-welcome { flex: 1; display: flex; flex-direction: column; }
+.home-page.is-welcome .home-workspace { flex: 1; }
+.home-page .home-welcome {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  gap: 10px; padding: 48px 24px; min-height: 320px;
+}
+/* the same lilac glow as the login page and the signed-out guide: the three first-impression screens match */
+/* Painted on the whole welcome column (its edges are the main area's: under the Overview strip, which is opaque and
+   paints over it, flush right and to the bottom). Each ellipse is sized in % of this box and reaches transparent at
+   70% of its radius, so it ends well inside every edge at any window size: the main glow spans 11.5–88.5% across and
+   10–80% down, the faint one 54–96% across and 7–49% down. No edge of the box is ever visible. */
+.home-page.is-welcome { position: relative; isolation: isolate; overflow: hidden; }
+.home-page.is-welcome::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse 55% 50% at 50% 45%, rgb(var(--accent-rgb) / .16), transparent 70%),
+              radial-gradient(ellipse 30% 30% at 75% 28%, rgb(var(--accent-rgb) / .07), transparent 70%);
+}
+.home-page .home-welcome h2 { font-size: 2rem; margin: 0; color: var(--accent); }
+.home-page .home-welcome-lead { color: var(--text-muted); font-size: 1.05rem; margin: 0 0 18px; }
+.home-page .home-welcome-file { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 6px; color: var(--text); }
+.home-page .home-welcome-file svg { color: var(--accent); flex: none; }
+.home-page .home-welcome-file small { color: var(--text-muted); }
+.home-page .home-welcome-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.home-page .home-welcome-choose { cursor: pointer; }
+.home-page .home-welcome-choose:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.home-page .home-welcome .form-error, .home-page .home-welcome .form-ok { margin-top: 14px; text-align: left; }
+
+/* Drag and drop: the same highlight as hover, nothing larger. */
+.home-page .dropzone.is-dragging { border-color: var(--accent); background: rgb(var(--accent-rgb) / 0.08); }
+.home-page .home-upload[aria-busy="true"] .dropzone { cursor: progress; opacity: 0.7; }
+
+/* Package check counts: a clean, aligned text grid (number right-aligned, label beside it; no boxes). */
+.home-page .facts li { display: grid; grid-template-columns: minmax(3ch, auto) 1fr; gap: 10px; align-items: baseline; }
+.home-page .facts li strong { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Parsing-warning disclosure. */
+.home-page .home-warning-details { margin-top: 12px; font-size: 0.85rem; color: var(--text-muted); }
+.home-page .home-warning-details summary { cursor: pointer; color: var(--accent); }
+.home-page .home-warning-details p { margin-top: 8px; }
+
+@keyframes home-spin { to { transform: rotate(360deg); } }
+@keyframes home-pulse { 50% { opacity: 0.3; } }
+@keyframes home-analysis-sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(320%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-page .step-running .stepper-num::after, .home-page .home-ellipsis { animation: none; }
+  .home-page .analysis-loading::after { animation: none; width: 100%; opacity: 0.55; }
+}
+
+/* Narrow screens: keep the shell and the upload input inside the viewport. */
+@media (max-width: 760px) {
+  .home-page .home-upload-row { grid-template-columns: minmax(0, 1fr); }
+  .shell:has(.home-page) { grid-template-columns: minmax(0, 1fr); }
+  .shell:has(.home-page) .sidebar { min-width: 0; overflow: hidden; }
+  .shell:has(.home-page) .sidebar nav { min-width: 0; overflow-x: auto; }
+  .shell:has(.home-page) .snapshot-select { min-width: 0; width: 100%; max-width: 100%; }
+  .home-page .dropzone { position: relative; }
+  .home-page .dropzone input { left: 0; top: 0; }
+}
+
+/* An upload started from the top bar reports here, where the upload card used to be. */
+.home-page .home-upload-row.home-upload-result { display: block; }
+.home-page .home-upload-result > p { margin-top: 0; }
+
+/* Results strip: a small header (run, finished time) and ONE row: the lilac percentage, the slim bar, the count chips. */
+.home-page .results-strip { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding-top: 12px; padding-bottom: 14px; }
+.home-page .results-strip-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; font-size: 0.8rem; }
+.home-page .results-strip-head h2 { margin: 0; font-size: 0.85rem; font-weight: 600; color: var(--text-muted); }
+.home-page .results-strip .notice { margin: 0; }
+.home-page .results-row { display: flex; align-items: center; gap: 18px; min-width: 0; flex-wrap: wrap; }
+.home-page .results-line { margin: 0; flex: none; display: flex; align-items: baseline; gap: 8px; }
+.home-page .results-percent { color: var(--accent); font-size: 1.75rem; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums; }
+.home-page .results-bar { flex: 1 1 200px; min-width: 120px; height: 8px; border-radius: 4px; background: var(--surface-raised); overflow: hidden; }
+.home-page .results-bar .bar-pass { fill: var(--pass); }
+.home-page .results-bar .bar-projected { fill: var(--warn); }
+.home-page .results-bar .bar-fail { fill: var(--fail); }
+.home-page .results-bar .bar-unknown { fill: var(--unknown); }
+.home-page .results-label { color: var(--accent); font-size: 1.1rem; }
+/* The counts take about 38% of the row (never less than they need); the bar shrinks to make room. */
+.home-page .results-counts { list-style: none; margin: 0; padding: 0; display: flex; align-items: stretch; flex: 0 0 38%; min-width: max-content; color: var(--text); }
+/* each count on one line: the number large, bold and coloured, its word beside it; the counts share the width evenly */
+.home-page .results-counts li { position: relative; flex: 1 1 auto; display: flex; align-items: baseline; justify-content: center; gap: 7px; padding: 0 18px; white-space: nowrap; }
+.home-page .results-counts li:last-child { padding-right: 4px; }
+.home-page .results-counts .count-num { font-size: 1.5rem; font-weight: 700; line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums; }
+.home-page .results-counts .count-word { font-size: 1rem; color: var(--text); }
+/* the numbers coloured by meaning */
+.home-page .results-counts .count-pass .count-num { color: var(--pass); }
+.home-page .results-counts .count-fail .count-num { color: var(--fail); }
+.home-page .results-counts .count-open .count-num { color: var(--warn); }
+.home-page .results-counts .count-unknown .count-num { color: var(--unknown); }
+/* thin vertical pipes between the counts */
+.home-page .results-counts li + li::before { content: ""; position: absolute; left: 0; top: 10%; bottom: 10%; width: 1px; background: var(--line); }
+
+/* The map (about two thirds) beside the latest findings (one third); stacked on narrow screens. */
+.home-page .home-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: stretch; min-width: 0; }
+@media (max-width: 1000px) { .home-page .home-row { grid-template-columns: minmax(0, 1fr); } }
+
+/* Latest findings: up to five open findings, each a link to its alert; addresses and requirement IDs in mono chips. */
+.home-page .home-findings { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.home-page .home-findings .results-head { align-items: baseline; }
+.home-page .home-findings .panel-title { margin: 0; }
+.home-page .home-findings > p { margin: 0; }
+.home-page .home-finding-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.home-page .home-finding-list li + li { border-top: 1px solid var(--line); }
+.home-page .home-finding {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 10px 8px;
+  border-radius: var(--radius-control); color: var(--text); text-decoration: none; min-width: 0;
+}
+/* hover: the raised surface only, nothing coloured */
+.home-page .home-finding:hover, .home-page .home-finding:focus-visible { background: var(--surface-raised); }
+.home-page .home-finding:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.home-page .home-finding-type { padding: 1px 8px; font-size: 0.75rem; }
+.home-page .home-finding-type.tone-fail { border-color: var(--fail); }
+.home-page .home-finding-type.tone-warn { border-color: var(--warn); }
+.home-page .home-finding-name { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.home-page .home-finding-device { font-size: 0.9rem; min-width: 0; overflow-wrap: anywhere; }
+.home-page .home-finding-role { color: var(--text-muted); font-size: 0.75rem; }
+.home-page .home-finding-chips { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.home-page .home-finding-chips .chip { font-size: 0.72rem; color: var(--text-muted); max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.home-page .home-findings-all { align-self: flex-start; }
+.home-page .home-findings .home-finding-list { margin-bottom: -6px; }   /* View all findings right under the last row */
+/* Side by side, the map sets the row's height; a longer findings list scrolls inside its own panel. */
+@media (min-width: 1001px) {
+  .home-page .home-findings { contain: size; }
+  .home-page .home-finding-list { flex: 0 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; }
+}
+
+/* The analysed run's mini map, two thirds of the row; the map fits the stage; the legend sits below it, in the
+   panel's lower-right corner, so it never covers a device. */
+.home-page .home-map { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.home-page .home-map .results-head { display: flex; align-items: baseline; gap: 12px; }
+.home-page .home-map .panel-title { margin: 0; }
+.home-page .home-map-open { margin-left: auto; }
+/* at least 520px tall on desktop; the stage takes what the header and legend leave */
+@media (min-width: 761px) { .home-page .home-map { min-height: 520px; } }
+.home-page .home-map-stage {
+  position: relative; flex: 1 1 auto; min-height: 380px; min-width: 0;
+  border: 1px solid var(--line); border-radius: var(--radius-control); background: var(--bg); overflow: hidden;
+}
+.home-page .home-map-canvas { position: absolute; inset: 0; }
+.home-page .home-map-canvas.is-pointing { cursor: pointer; }
+.home-page .home-map-status { position: absolute; inset: 0; display: grid; place-content: center; gap: 8px; margin: 0; }
+.home-page .home-map-legend {
+  list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 18px;
+  font-size: 0.8rem; color: var(--text-muted);
+}
+.home-page .home-map-legend li { display: flex; align-items: center; gap: 8px; }
+.home-page .home-map-swatch { width: 18px; height: 3px; border-radius: 2px; flex: none; }
+.home-page .swatch-fail { background: var(--fail); }
+.home-page .swatch-pass { background: var(--pass); }
+.home-page .swatch-neutral { background: var(--unknown); }
+.home-page .swatch-concern { background: var(--warn); }
+@media (max-width: 760px) {
+  .home-page .home-map-stage { height: 300px; min-height: 300px; flex: none; }
+  .home-page .home-stepper { flex-direction: column; align-items: stretch; gap: 10px; }
+  .home-page .stepper-step, .home-page .stepper-step:last-child { flex: none; }
+  .home-page .stepper-step:not(:last-child)::after { display: none; }
+  .home-page .results-bar-row { flex-direction: column; align-items: stretch; gap: 6px; }
+  .home-page .results-counts { flex-basis: 100%; }
+}

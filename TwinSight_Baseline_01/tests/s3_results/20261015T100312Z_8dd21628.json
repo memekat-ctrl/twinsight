@@ -1,0 +1,11 @@
+{
+  "scenario": "S3",
+  "run_id": "20261015T100312Z_8dd21628",
+  "batfish_network": "twinsight_s3_20261015t100312z_8dd21628",
+  "scope": "Exact modelled endpoint forward flows plus THREE other IT source addresses starting at I-FW ingress. Not full-subnet, sessions or live SSH-service proof.",
+  "repair_source": "Hand-built repair control; not an LLM proposal",
+  "snapshots": {},
+  "passed": false,
+  "error": "ConnectionError: HTTPConnectionPool(host='localhost', port=9996): Max retries exceeded with url: /v2/question_templates?verbose=False (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=9996): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+  "baseline_unchanged": true
+}

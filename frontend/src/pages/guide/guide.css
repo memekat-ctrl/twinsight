@@ -1,0 +1,98 @@
+/* In-app guides: the app's tokens only (surfaces, line colour, lilac accent, teal for inline code). */
+.guide-page { max-width: 1240px; --guide-bar-height: 76px; }
+/* signed in, the Back line above the switcher makes the sticky bar taller: its line (~22px) plus the 8px gap */
+.guide-page:has(.guide-back-link) { --guide-bar-height: 106px; }
+
+/* The sticky bar: clear air under the top bar like other pages' title rows, and sticky just under it (the same
+   offset as the top bar itself); the contents list sticks below it. Signed in it holds the Back line, then the
+   switcher row. */
+.guide-bar {
+  position: sticky; top: calc(var(--sticky-nav-offset, 0px) + var(--topbar-height, 64px)); z-index: 20;
+  min-height: var(--guide-bar-height); box-sizing: border-box;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  margin: 0 calc(-1 * var(--page-gutter, 28px)); padding: 20px var(--page-gutter, 28px) 12px;
+  background: var(--bg);
+}
+.guide-bar-row { align-self: stretch; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.guide-public .guide-bar { top: 0; margin: 0; padding-left: 0; padding-right: 0; }
+.guide-back-link { color: var(--accent); text-decoration: none; font-size: 0.85rem; font-weight: 500; line-height: 1.6; }
+.guide-back-link:hover { color: var(--accent-hover); text-decoration: underline; }
+.guide-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.guide-actions .btn { font-weight: 500; text-decoration: none; }
+.guide-switch { display: inline-flex; gap: 4px; padding: 4px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-control); }
+.guide-switch-link { padding: 6px 14px; border-radius: 6px; color: var(--text-muted); text-decoration: none; font-weight: 500; }
+.guide-switch-link:hover { color: var(--text); }
+.guide-switch-link[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+
+.guide-layout { display: grid; grid-template-columns: minmax(200px, 260px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.guide-toc { padding: 16px; font-size: 0.88rem; }
+.guide-toc-title { font-size: 0.8rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
+.guide-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.guide-toc a { color: var(--text-muted); text-decoration: none; line-height: 1.35; display: block; }
+.guide-toc a:hover { color: var(--accent); }
+@media (min-width: 1000px) {
+  .guide-toc {
+    --guide-toc-top: calc(var(--sticky-nav-offset, 0px) + var(--topbar-height, 64px) + var(--guide-bar-height) + 8px);
+    position: sticky; top: var(--guide-toc-top); max-height: calc(100dvh - var(--guide-toc-top) - 16px); overflow-y: auto; }
+  .guide-public .guide-toc { --guide-toc-top: calc(var(--guide-bar-height) + 8px); }
+}
+@media (max-width: 999px) { .guide-layout { grid-template-columns: minmax(0, 1fr); } }
+
+/* the document */
+.guide-doc { padding: 28px clamp(20px, 3vw, 40px); line-height: 1.65; min-width: 0; }
+.guide-doc > * + * { margin-top: 14px; }
+.guide-doc h1,
+.shell .main main .guide-doc h1 { font-size: 1.9rem; line-height: 1.2; color: var(--text); letter-spacing: -0.02em; font-weight: 600; }
+.guide-doc h2 { font-size: 1.3rem; margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--accent);
+  scroll-margin-top: calc(var(--sticky-nav-offset, 0px) + var(--topbar-height, 64px) + var(--guide-bar-height) + 8px); }
+.guide-public .guide-doc h2 { scroll-margin-top: calc(var(--guide-bar-height) + 8px); }
+.guide-doc h3 { font-size: 1.05rem; margin-top: 24px; }
+.guide-doc h1 + h3 { margin-top: 8px; color: var(--text-muted); font-weight: 500; }
+.guide-doc hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+.guide-doc ul, .guide-doc ol { padding-left: 22px; }
+.guide-doc li + li { margin-top: 4px; }
+.guide-doc blockquote { margin-left: 0; padding: 8px 16px; border-left: 3px solid var(--accent-deep); background: var(--surface-raised);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0; color: var(--text-muted); }
+.guide-doc em { color: var(--text-muted); }
+.guide-doc code { font-family: var(--font-mono); font-size: 0.86em; color: var(--pass);
+  background: var(--surface-raised); padding: 1px 5px; border-radius: 4px; }
+
+/* code blocks and tables: the same surfaces and lines as the Compliance tables */
+.guide-code { position: relative; }
+.guide-code pre { margin: 0; font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.55; overflow-x: auto;
+  background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-control); padding: 14px 16px; }
+.guide-code pre code { background: none; padding: 0; color: var(--text); font-size: inherit; }
+.guide-copy { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.guide-doc .table-wrap { border: 1px solid var(--line); border-radius: var(--radius-control); background: var(--surface); }
+.guide-doc .data-table { font-size: 0.9rem; }
+.guide-doc .data-table td code { white-space: nowrap; }
+.guide-public .guide-page { margin: 0 auto; padding: 0; }
+
+/* Print / save as PDF: only the article, dark text on white, no app chrome or buttons. Scoped to a page that shows a
+   guide, so printing any other page is unchanged. */
+@media print {
+  body:has(.guide-page) { background: #fff; color: #111; }
+  body:has(.guide-page) .sidebar,
+  body:has(.guide-page) .topbar,
+  body:has(.guide-page) .guide-public-head,
+  .guide-bar, .guide-back-link, .guide-toc, .guide-page button, .guide-copy { display: none !important; }
+  body:has(.guide-page) .shell { display: block; }
+  .guide-public::before { display: none; }
+  .guide-public, .guide-page, .shell .main main .guide-page { padding: 0; max-width: none; }
+  .guide-layout { display: block; }
+  .guide-doc { border: 0; background: none; padding: 0; color: #111; }
+  .guide-doc h1, .shell .main main .guide-doc h1, .guide-doc h2, .guide-doc h3 { color: #111; }
+  .guide-doc h2 { border-top-color: #ccc; break-after: avoid; }
+  .guide-doc h3 { break-after: avoid; }
+  .guide-doc em, .guide-doc blockquote { color: #333; }
+  .guide-doc blockquote { background: none; border-left-color: #999; }
+  .guide-doc a { color: #111; }
+  .guide-doc code { color: #111; background: #f2f2f2; }
+  .guide-code pre { background: #f7f7f7; border-color: #ccc; color: #111; white-space: pre-wrap; overflow: visible; }
+  .guide-code pre code { color: #111; }
+  .guide-doc .table-wrap { border-color: #ccc; background: none; overflow: visible; }
+  .guide-doc .data-table th, .guide-doc .data-table td { border-top-color: #ccc; color: #111; }
+  .guide-doc .data-table td code { white-space: normal; }
+  .guide-code, .guide-doc table, .guide-doc tr, .guide-doc blockquote { break-inside: avoid; }
+}

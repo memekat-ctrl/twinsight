@@ -1,0 +1,59 @@
+{
+  "id": "cis-asa-9x-v1.1.0",
+  "publisher": "Center for Internet Security",
+  "title": "CIS Cisco ASA 9.x Firewall Benchmark",
+  "version": "v1.1.0",
+  "source": "https://www.cisecurity.org/benchmark/cisco",
+  "target_technology": "The benchmark overview specifies ASA 9.8 and testing against 9.8(4).",
+  "note": "Selected identifiers and original summaries only. No benchmark document is distributed by TwinSight. Compatibility with older releases is stated separately in the selected profile.",
+  "recommendations": {
+    "1.1.4": {
+      "title": "Password recovery disabled",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "21-22"
+    },
+    "1.4.1.1": {
+      "title": "Local authentication failure limit",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "43-44"
+    },
+    "1.6.2": {
+      "title": "SSH version 2",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "86-87"
+    },
+    "1.6.4": {
+      "title": "Secure copy enabled",
+      "level": 2,
+      "assessment": "Automated",
+      "pages": "90-91"
+    },
+    "1.8.1": {
+      "title": "Console idle timeout",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "102-103"
+    },
+    "1.8.2": {
+      "title": "SSH idle timeout",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "104-105"
+    },
+    "1.10.1": {
+      "title": "Logging enabled",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "119-120"
+    },
+    "1.10.6": {
+      "title": "Log timestamps enabled",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "129-130"
+    }
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "scenario": "S6",
+  "run_id": "20261015T105816Z_7e1fdf47",
+  "batfish_network": "twinsight_s6_20261015t105816z_7e1fdf47",
+  "scope": "Synthetic recorded service observations plus three exact modelled forward flows. No live service test or restart, session or whole-subnet proof.",
+  "control": "Fixed is an input-record control, not a deployed repair or simulated application restart.",
+  "snapshots": {
+    "broken": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "flows": [
+        {
+          "requirement": "REQ-01",
+          "src": "203.0.113.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=ext-pc [203.0.113.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "requirement": "REQ-02",
+          "src": "10.10.10.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "requirement": "REQ-03",
+          "src": "10.10.20.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        }
+      ],
+      "service_checks": [
+        {
+          "requirement_id": "SVC-01",
+          "asset_id": "web-s",
+          "status": "VIOLATED",
+          "evidence": {
+            "asset_id": "web-s",
+            "service": "web",
+            "state": "stopped",
+            "listening": false,
+            "protocol": "TCP",
+            "port": 443,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as stopped at snapshot time.",
+          "expected_test_status": "VIOLATED",
+          "test_passed": true
+        },
+        {
+          "requirement_id": "SVC-02",
+          "asset_id": "app-s",
+          "status": "MET",
+          "evidence": {
+            "asset_id": "app-s",
+            "service": "application",
+            "state": "running",
+            "listening": true,
+            "protocol": "TCP",
+            "port": 8443,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as running and listening at snapshot time.",
+          "expected_test_status": "MET",
+          "test_passed": true
+        },
+        {
+          "requirement_id": "SVC-03",
+          "asset_id": "db-s",
+          "status": "MET",
+          "evidence": {
+            "asset_id": "db-s",
+            "service": "database",
+            "state": "running",
+            "listening": true,
+            "protocol": "TCP",
+            "port": 1433,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as running and listening at snapshot time.",
+          "expected_test_status": "MET",
+          "test_passed": true
+        }
+      ],
+      "observation": "The tested network flows reach WEB-S, but its supplied service record says stopped at snapshot time. Report the recorded service issue separately from network reachability."
+    },
+    "fixed": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 94,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 104,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 114,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 124,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[94, 104, 114, 124]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "flows": [
+        {
+          "requirement": "REQ-01",
+          "src": "203.0.113.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=ext-pc [203.0.113.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: ext-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 203.0.113.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 203.0.113.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: rt1\n  RECEIVED(GigabitEthernet0/0)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/1 with resolved next-hop IP: 10.0.0.2, Routes: [static (Network: 10.10.0.0/16, Next Hop: ip 10.0.0.2)])\n  TRANSMITTED(GigabitEthernet0/1)\n3. node: p-fw\n  RECEIVED(port1)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "requirement": "REQ-02",
+          "src": "10.10.10.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=it-pc [10.10.10.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        },
+        {
+          "requirement": "REQ-03",
+          "src": "10.10.20.10",
+          "dst": "10.10.50.10",
+          "protocol": "TCP",
+          "port": 443,
+          "actual": [
+            "ACCEPTED"
+          ],
+          "passed": true,
+          "rows": [
+            {
+              "Flow": "start=hr-pc [10.10.20.10:49152->10.10.50.10:443 TCP (SYN)]",
+              "Traces": [
+                "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+              ],
+              "TraceCount": 1
+            }
+          ],
+          "traces": [
+            "ACCEPTED\n1. node: hr-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.20.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.20.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan20)\n  FORWARDED(Forwarded out interface: port1 with resolved next-hop IP: 10.0.0.5, Routes: [static (Network: 0.0.0.0/0, Next Hop: interface port1 ip 10.0.0.5)])\n  PERMITTED(interface~port1~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port1)\n3. node: p-fw\n  RECEIVED(port2)\n  FORWARDED(Forwarded out interface: port3, Routes: [connected (Network: 10.10.50.0/24, Next Hop: interface port3)])\n  PERMITTED(interface~port3~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(port3)\n4. node: web-s\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+          ]
+        }
+      ],
+      "service_checks": [
+        {
+          "requirement_id": "SVC-01",
+          "asset_id": "web-s",
+          "status": "MET",
+          "evidence": {
+            "asset_id": "web-s",
+            "service": "web",
+            "state": "running",
+            "listening": true,
+            "protocol": "TCP",
+            "port": 443,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as running and listening at snapshot time.",
+          "expected_test_status": "MET",
+          "test_passed": true
+        },
+        {
+          "requirement_id": "SVC-02",
+          "asset_id": "app-s",
+          "status": "MET",
+          "evidence": {
+            "asset_id": "app-s",
+            "service": "application",
+            "state": "running",
+            "listening": true,
+            "protocol": "TCP",
+            "port": 8443,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as running and listening at snapshot time.",
+          "expected_test_status": "MET",
+          "test_passed": true
+        },
+        {
+          "requirement_id": "SVC-03",
+          "asset_id": "db-s",
+          "status": "MET",
+          "evidence": {
+            "asset_id": "db-s",
+            "service": "database",
+            "state": "running",
+            "listening": true,
+            "protocol": "TCP",
+            "port": 1433,
+            "observed_at": "2026-10-14T09:00:00+03:00",
+            "source": "synthetic_fixture",
+            "synthetic": true
+          },
+          "reason": "Service recorded as running and listening at snapshot time.",
+          "expected_test_status": "MET",
+          "test_passed": true
+        }
+      ],
+      "observation": "The tested network flows reach WEB-S and the supplied record says running/listening. This does not prove a real HTTPS application works."
+    }
+  },
+  "passed": true,
+  "unknown_evidence_controls": [
+    {
+      "case": "missing file",
+      "result": {
+        "requirement_id": "SVC-01",
+        "asset_id": "web-s",
+        "status": "UNKNOWN",
+        "evidence": null,
+        "reason": "Service evidence file missing."
+      },
+      "passed": true
+    },
+    {
+      "case": "missing WEB-S record",
+      "result": {
+        "requirement_id": "SVC-01",
+        "asset_id": "web-s",
+        "status": "UNKNOWN",
+        "evidence": null,
+        "reason": "No matching record."
+      },
+      "passed": true
+    },
+    {
+      "case": "duplicate WEB-S records",
+      "result": {
+        "requirement_id": "SVC-01",
+        "asset_id": "web-s",
+        "status": "UNKNOWN",
+        "evidence": null,
+        "reason": "Duplicate records; no unambiguous observation."
+      },
+      "passed": true
+    }
+  ],
+  "baseline_unchanged": true
+}

@@ -1,0 +1,11 @@
+# Runtime
+fastapi==0.143.3
+uvicorn==0.54.0
+pydantic-settings==2.16.0
+SQLAlchemy==2.1.5
+argon2-cffi==25.1.0
+python-multipart==0.0.32
+# Batfish client: same version that already works with the tested scripts on Python 3.14
+pybatfish==2026.9.17.3748
+# Language model (Groq cloud API); same version as the tested prototype
+groq==1.7.0

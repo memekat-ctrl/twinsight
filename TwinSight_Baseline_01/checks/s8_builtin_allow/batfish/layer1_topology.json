@@ -1,0 +1,16 @@
+{
+  "edges": [
+    {
+      "node1": {"hostname": "sw1",   "interfaceName": "GigabitEthernet0/24"},
+      "node2": {"hostname": "i-fw",  "interfaceName": "port2"}
+    },
+    {
+      "node1": {"hostname": "sw1",   "interfaceName": "GigabitEthernet0/1"},
+      "node2": {"hostname": "it-pc", "interfaceName": "GigabitEthernet0/0"}
+    },
+    {
+      "node1": {"hostname": "sw1",   "interfaceName": "GigabitEthernet0/2"},
+      "node2": {"hostname": "hr-pc", "interfaceName": "GigabitEthernet0/0"}
+    }
+  ]
+}

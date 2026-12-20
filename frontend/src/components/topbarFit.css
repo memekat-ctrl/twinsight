@@ -1,0 +1,12 @@
+/* The top bar fits down to 1024px wide (overview phase 4): the snapshot selector is the only part that gives up width,
+   ending in an ellipsis (its full name stays in its tooltip); the Upload button, version badge, alerts bell and
+   account menu never shrink, so they stay reachable. Phone widths keep their own full-width selector (shellSticky). */
+@media (min-width: 761px) {
+  .topbar { min-width: 0; }
+  .topbar > * { flex-shrink: 0; }
+  .topbar > .snapshot-select {
+    flex: 0 1 auto; min-width: 0; max-width: 360px;
+    overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  }
+  .topbar > .topbar-spacer { flex: 1 1 0; min-width: 0; }
+}

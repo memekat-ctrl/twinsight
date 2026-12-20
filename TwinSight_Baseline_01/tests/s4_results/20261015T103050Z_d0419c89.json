@@ -1,0 +1,353 @@
+{
+  "scenario": "S4",
+  "run_id": "20261015T103050Z_d0419c89",
+  "batfish_network": "twinsight_s4_20261015t103050z_d0419c89",
+  "scope": "Selected modelled forward flows. Not sessions, return-path, full-subnet or live-service proof.",
+  "repair_source": "Hand-built route repair control; not an LLM proposal",
+  "snapshots": {
+    "broken": {
+      "fileParseStatus": [
+        {
+          "File_Name": "configs/app-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "app-s"
+          ]
+        },
+        {
+          "File_Name": "configs/db-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "db-s"
+          ]
+        },
+        {
+          "File_Name": "configs/ext-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "ext-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/p-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "p-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/rt1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "rt1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        },
+        {
+          "File_Name": "configs/sw2.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw2"
+          ]
+        },
+        {
+          "File_Name": "configs/sw3.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw3"
+          ]
+        },
+        {
+          "File_Name": "configs/web-s.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "web-s"
+          ]
+        }
+      ],
+      "parseWarning": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 100,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 110,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 120,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 130,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 140,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 150,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 160,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 89,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 99,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 109,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/p-fw.cfg",
+          "Line": 119,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ],
+      "initIssues": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[100, 110, 120, 130, 140, 150, 160]",
+            "configs/p-fw.cfg:[89, 99, 109, 119]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ],
+      "userProvidedLayer1Edges": [
+        {
+          "Interface": "sw2[GigabitEthernet0/1]",
+          "Remote_Interface": "app-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "i-fw[port2]",
+          "Remote_Interface": "sw1[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "i-fw[port3]",
+          "Remote_Interface": "sw2[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "ext-pc[GigabitEthernet0/0]",
+          "Remote_Interface": "rt1[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw3[GigabitEthernet0/1]",
+          "Remote_Interface": "web-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "p-fw[port3]",
+          "Remote_Interface": "sw3[GigabitEthernet0/24]"
+        },
+        {
+          "Interface": "rt1[GigabitEthernet0/1]",
+          "Remote_Interface": "p-fw[port1]"
+        },
+        {
+          "Interface": "p-fw[port2]",
+          "Remote_Interface": "i-fw[port1]"
+        },
+        {
+          "Interface": "sw2[GigabitEthernet0/2]",
+          "Remote_Interface": "db-s[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        }
+      ],
+      "unexpected_issues": [],
+      "p_fw_routes": [
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "0.0.0.0/0",
+          "Next_Hop": "interface port1 ip 10.0.0.1",
+          "Protocol": "static",
+          "Metric": 0,
+          "Admin_Distance": 10,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.0.0.0/30",
+          "Next_Hop": "interface port1",
+          "Protocol": "connected",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.0.0.2/32",
+          "Next_Hop": "interface port1",
+          "Protocol": "local",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.0.0.4/30",
+          "Next_Hop": "interface port2",
+          "Protocol": "connected",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.0.0.5/32",
+          "Next_Hop": "interface port2",
+          "Protocol": "local",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.10.10.0/24",
+          "Next_Hop": "interface port2 ip 10.0.0.6",
+          "Protocol": "static",
+          "Metric": 0,
+          "Admin_Distance": 10,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.10.20.0/24",
+          "Next_Hop": "interface port2 ip 10.0.0.6",
+          "Protocol": "static",
+          "Metric": 0,
+          "Admin_Distance": 10,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.10.40.0/24",
+          "Next_Hop": "interface port2 ip 10.0.0.6",
+          "Protocol": "static",
+          "Metric": 0,
+          "Admin_Distance": 10,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.10.50.0/24",
+          "Next_Hop": "interface port3",
+          "Protocol": "connected",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        },
+        {
+          "Node": "p-fw",
+          "VRF": "root:0",
+          "Network": "10.10.50.1/32",
+          "Next_Hop": "interface port3",
+          "Protocol": "local",
+          "Metric": 0,
+          "Admin_Distance": 0,
+          "Tag": null
+        }
+      ]
+    }
+  },
+  "passed": false,
+  "error": "RuntimeError: No route covering APP-S found in P-FW routing table.",
+  "baseline_unchanged": true
+}

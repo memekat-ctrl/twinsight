@@ -1,0 +1,296 @@
+{
+  "mode": "builtins",
+  "results": [
+    {
+      "snapshot": "builtin-allow",
+      "question": "fileParseStatus",
+      "rows": [
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-allow",
+      "question": "parseWarning",
+      "rows": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 53,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 63,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-allow",
+      "question": "initIssues",
+      "rows": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[53, 63]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-allow",
+      "question": "userProvidedLayer1Edges",
+      "rows": [
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/24]",
+          "Remote_Interface": "i-fw[port2]"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-allow",
+      "validation_gate": "passed",
+      "unexpected_issues": []
+    },
+    {
+      "label": "builtin-allow: 10.10.10.10 -> 10.10.20.10 TCP/22",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  PERMITTED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan20)\n3. node: hr-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "builtin-allow: 10.10.10.10 -> 10.10.20.10 TCP/443",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  PERMITTED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan20)\n3. node: hr-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "builtin-allow: 10.10.10.10 -> 10.10.20.10 UDP/53",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  PERMITTED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan20)\n3. node: hr-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "label": "builtin-allow: 10.10.10.10 -> 10.10.20.10 ICMP/-",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "allow",
+      "dispositions": [
+        "ACCEPTED"
+      ],
+      "passed": true,
+      "traces": [
+        "ACCEPTED\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  PERMITTED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))\n  TRANSMITTED(vlan20)\n3. node: hr-pc\n  RECEIVED(GigabitEthernet0/0)\n  ACCEPTED(GigabitEthernet0/0)"
+      ]
+    },
+    {
+      "snapshot": "builtin-deny",
+      "question": "fileParseStatus",
+      "rows": [
+        {
+          "File_Name": "configs/hr-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "hr-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/i-fw.cfg",
+          "Status": "PARTIALLY_UNRECOGNIZED",
+          "File_Format": "FORTIOS",
+          "Nodes": [
+            "i-fw"
+          ]
+        },
+        {
+          "File_Name": "configs/it-pc.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "it-pc"
+          ]
+        },
+        {
+          "File_Name": "configs/sw1.cfg",
+          "Status": "PASSED",
+          "File_Format": "CISCO_IOS",
+          "Nodes": [
+            "sw1"
+          ]
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-deny",
+      "question": "parseWarning",
+      "rows": [
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 53,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        },
+        {
+          "Filename": "configs/i-fw.cfg",
+          "Line": 63,
+          "Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]",
+          "Comment": "This syntax is unrecognized"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-deny",
+      "question": "initIssues",
+      "rows": [
+        {
+          "Nodes": null,
+          "Source_Lines": [
+            "configs/i-fw.cfg:[53, 63]"
+          ],
+          "Type": "Parse warning",
+          "Details": "This syntax is unrecognized",
+          "Line_Text": "set schedule \"always\"",
+          "Parser_Context": "[cfp_set cfpe cfp_edit cfp cf_policy c_firewall s_config statement fortios_configuration]"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-deny",
+      "question": "userProvidedLayer1Edges",
+      "rows": [
+        {
+          "Interface": "sw1[GigabitEthernet0/1]",
+          "Remote_Interface": "it-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/2]",
+          "Remote_Interface": "hr-pc[GigabitEthernet0/0]"
+        },
+        {
+          "Interface": "sw1[GigabitEthernet0/24]",
+          "Remote_Interface": "i-fw[port2]"
+        }
+      ]
+    },
+    {
+      "snapshot": "builtin-deny",
+      "validation_gate": "passed",
+      "unexpected_issues": []
+    },
+    {
+      "label": "builtin-deny: 10.10.10.10 -> 10.10.20.10 TCP/22",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  DENIED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "builtin-deny: 10.10.10.10 -> 10.10.20.10 TCP/443",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  DENIED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "builtin-deny: 10.10.10.10 -> 10.10.20.10 UDP/53",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  DENIED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    },
+    {
+      "label": "builtin-deny: 10.10.10.10 -> 10.10.20.10 ICMP/-",
+      "coverage": "four protocol/port probes; not exhaustive",
+      "expected": "deny",
+      "dispositions": [
+        "DENIED_OUT"
+      ],
+      "passed": true,
+      "traces": [
+        "DENIED_OUT\n1. node: it-pc\n  ORIGINATED(default)\n  FORWARDED(Forwarded out interface: GigabitEthernet0/0 with resolved next-hop IP: 10.10.10.1, Routes: [static (Network: 0.0.0.0/0, Next Hop: ip 10.10.10.1)])\n  TRANSMITTED(GigabitEthernet0/0)\n2. node: i-fw\n  RECEIVED(vlan10)\n  FORWARDED(Forwarded out interface: vlan20, Routes: [connected (Network: 10.10.20.0/24, Next Hop: interface vlan20)])\n  DENIED(interface~vlan20~OUTGOING_FILTER (EGRESS_FILTER))"
+      ]
+    }
+  ],
+  "failed_checks": []
+}

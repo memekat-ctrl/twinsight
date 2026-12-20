@@ -1,0 +1,114 @@
+{
+  "edges": [
+    {
+      "node1": {
+        "hostname": "ext-pc",
+        "interfaceName": "GigabitEthernet0/0"
+      },
+      "node2": {
+        "hostname": "rt1",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "rt1",
+        "interfaceName": "GigabitEthernet0/1"
+      },
+      "node2": {
+        "hostname": "p-fw",
+        "interfaceName": "port1"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "p-fw",
+        "interfaceName": "port2"
+      },
+      "node2": {
+        "hostname": "i-fw",
+        "interfaceName": "port1"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "p-fw",
+        "interfaceName": "port3"
+      },
+      "node2": {
+        "hostname": "sw3",
+        "interfaceName": "GigabitEthernet0/24"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "i-fw",
+        "interfaceName": "port2"
+      },
+      "node2": {
+        "hostname": "sw1",
+        "interfaceName": "GigabitEthernet0/24"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "i-fw",
+        "interfaceName": "port3"
+      },
+      "node2": {
+        "hostname": "sw2",
+        "interfaceName": "GigabitEthernet0/24"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "sw1",
+        "interfaceName": "GigabitEthernet0/1"
+      },
+      "node2": {
+        "hostname": "it-pc",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "sw1",
+        "interfaceName": "GigabitEthernet0/2"
+      },
+      "node2": {
+        "hostname": "hr-pc",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "sw2",
+        "interfaceName": "GigabitEthernet0/1"
+      },
+      "node2": {
+        "hostname": "app-s",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "sw2",
+        "interfaceName": "GigabitEthernet0/2"
+      },
+      "node2": {
+        "hostname": "db-s",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    },
+    {
+      "node1": {
+        "hostname": "sw3",
+        "interfaceName": "GigabitEthernet0/1"
+      },
+      "node2": {
+        "hostname": "web-s",
+        "interfaceName": "GigabitEthernet0/0"
+      }
+    }
+  ]
+}

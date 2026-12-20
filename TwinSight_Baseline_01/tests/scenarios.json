@@ -1,0 +1,39 @@
+{
+  "not_runtime_input": true,
+  "scenarios": [
+    {
+      "id": "S1",
+      "change": "none"
+    },
+    {
+      "id": "S2",
+      "change": "I-FW policy 40 action deny"
+    },
+    {
+      "id": "S3",
+      "change": "I-FW policy 50 srcaddr IT-NET"
+    },
+    {
+      "id": "S4",
+      "change": "Remove P-FW static route to 10.10.30.0/24",
+      "expected": "Requirement 04 fails; exact disposition and cause attribution require live inspection."
+    },
+    {
+      "id": "S5",
+      "change": "SW2 trunk allowed VLANs 30 only"
+    },
+    {
+      "id": "S6",
+      "change": "WEB-S service record stopped, listening false; no config change"
+    },
+    {
+      "id": "S7",
+      "change": "shutdown SW2 GigabitEthernet0/2; update corresponding synthetic interface observation consistently"
+    },
+    {
+      "id": "S8",
+      "change": "Insert broad first I-FW policy using all four VLAN interfaces and built-ins all/ALL only after compatibility checks pass"
+    }
+  ],
+  "candidate_repairs": "planned; not validated on full baseline"
+}

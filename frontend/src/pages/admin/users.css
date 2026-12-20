@@ -1,0 +1,31 @@
+/* Manage Users: the shared panel / table / button styles do the work; only the layout is local. */
+.users-add-title { display: flex; align-items: center; gap: 6px; }
+.users-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+/* Below ~1200 px (a 1366-px laptop at 125 % zoom) the form goes under the table so no column is cut off. */
+@media (max-width: 1200px) { .users-layout { grid-template-columns: minmax(0, 1fr); } .users-add { max-width: 480px; } }
+.users-form .input, .users-form .select { padding: 10px 12px; min-height: 0; }
+.users-table td { vertical-align: middle; }
+/* Stable columns: a fixed layout with explicit widths, so the Deactivate confirmation, deactivating, reactivating and
+   role changes never move a column. Each width fits that column's widest content (the role dropdown, the
+   "Deactivated" badge, one sign-in method, a date and time, one action button); Email takes whatever is left. Below
+   the minimum width the table scrolls inside its wrap instead of crushing the Email column. */
+.users-table { table-layout: fixed; min-width: 720px; }
+.users-table .users-col-role { width: 163px; }
+.users-table .users-col-status { width: 118px; }
+.users-table .users-col-signin { width: 85px; }
+.users-table .users-col-when { width: 161px; }
+.users-table .users-col-actions { width: 110px; }
+.users-row-inactive td:first-child { color: var(--text-muted); }
+.users-role { min-width: 9.5em; }
+.users-actions { text-align: right; white-space: nowrap; }
+.users-when { white-space: nowrap; }
+/* a date longer than its column (another locale) wraps; in a fixed layout it would otherwise run under the button */
+.users-table td.users-when { white-space: normal; }
+.users-table td:first-child { word-break: break-all; }
+.users-add .field + .field { margin-top: 0; }
+/* The confirmation spans the row's last three cells: the question wraps inside them, the buttons stay whole. */
+.users-confirm { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; max-width: 100%; }
+.users-confirm > .small { white-space: normal; overflow-wrap: anywhere; min-width: 0; }
+.users-confirm > .btn { flex: none; }
+.users-form { display: grid; gap: 14px; }
+.notice-ok { border-color: rgb(125 226 209 / 0.6); background: rgb(125 226 209 / 0.08); }

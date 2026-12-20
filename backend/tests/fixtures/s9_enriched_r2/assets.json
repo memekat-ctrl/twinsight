@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "app-s",
+      "display_name": "APP-S",
+      "batfish_node": "app-s",
+      "role": "application_server",
+      "config_file": "network/configs/app-s.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "10.10.30.10",
+      "prefix_length": 24,
+      "gateway": "10.10.30.1",
+      "zone": "Application",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    },
+    {
+      "id": "db-s",
+      "display_name": "DB-S",
+      "batfish_node": "db-s",
+      "role": "database_server",
+      "config_file": "network/configs/db-s.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "10.10.40.10",
+      "prefix_length": 24,
+      "gateway": "10.10.40.1",
+      "zone": "Database",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    },
+    {
+      "id": "ext-pc",
+      "display_name": "EXT-PC",
+      "batfish_node": "ext-pc",
+      "role": "external_test_host",
+      "config_file": "network/configs/ext-pc.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "203.0.113.10",
+      "prefix_length": 24,
+      "gateway": "203.0.113.1",
+      "zone": "External",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    },
+    {
+      "id": "hr-pc",
+      "display_name": "HR-PC",
+      "batfish_node": "hr-pc",
+      "role": "user_pc",
+      "config_file": "network/configs/hr-pc.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "10.10.20.10",
+      "prefix_length": 24,
+      "gateway": "10.10.20.1",
+      "zone": "HR",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    },
+    {
+      "id": "i-fw",
+      "display_name": "I-FW",
+      "batfish_node": "i-fw",
+      "role": "firewall",
+      "config_file": "network/configs/i-fw.cfg",
+      "interfaces": [
+        "port1",
+        "port2",
+        "port3",
+        "vlan10",
+        "vlan20",
+        "vlan30",
+        "vlan40"
+      ],
+      "software": {
+        "vendor": "Fortinet",
+        "product": "FortiOS",
+        "version": "7.2.6",
+        "provenance": "synthetic_declared_test_target"
+      },
+      "model_note": "Synthetic FortiGate configuration; hardware model unspecified. Software metadata is fixture intent, not observed firmware."
+    },
+    {
+      "id": "it-pc",
+      "display_name": "IT-PC",
+      "batfish_node": "it-pc",
+      "role": "user_pc",
+      "config_file": "network/configs/it-pc.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "10.10.10.10",
+      "prefix_length": 24,
+      "gateway": "10.10.10.1",
+      "zone": "IT",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    },
+    {
+      "id": "p-fw",
+      "display_name": "P-FW",
+      "batfish_node": "p-fw",
+      "role": "firewall",
+      "config_file": "network/configs/p-fw.cfg",
+      "interfaces": [
+        "port1",
+        "port2",
+        "port3"
+      ],
+      "software": {
+        "vendor": "Fortinet",
+        "product": "FortiOS",
+        "version": "7.2.6",
+        "provenance": "synthetic_declared_test_target"
+      },
+      "model_note": "Synthetic FortiGate configuration; hardware model unspecified. Software metadata is fixture intent, not observed firmware."
+    },
+    {
+      "id": "rt1",
+      "display_name": "RT1",
+      "batfish_node": "rt1",
+      "role": "router",
+      "config_file": "network/configs/rt1.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0",
+        "GigabitEthernet0/1"
+      ]
+    },
+    {
+      "id": "sw1",
+      "display_name": "SW1",
+      "batfish_node": "sw1",
+      "role": "switch",
+      "config_file": "network/configs/sw1.cfg",
+      "interfaces": [
+        "GigabitEthernet0/1",
+        "GigabitEthernet0/2",
+        "GigabitEthernet0/24"
+      ]
+    },
+    {
+      "id": "sw2",
+      "display_name": "SW2",
+      "batfish_node": "sw2",
+      "role": "switch",
+      "config_file": "network/configs/sw2.cfg",
+      "interfaces": [
+        "GigabitEthernet0/1",
+        "GigabitEthernet0/2",
+        "GigabitEthernet0/24"
+      ]
+    },
+    {
+      "id": "sw3",
+      "display_name": "SW3",
+      "batfish_node": "sw3",
+      "role": "switch",
+      "config_file": "network/configs/sw3.cfg",
+      "interfaces": [
+        "GigabitEthernet0/1",
+        "GigabitEthernet0/24"
+      ]
+    },
+    {
+      "id": "web-s",
+      "display_name": "WEB-S",
+      "batfish_node": "web-s",
+      "role": "web_server",
+      "config_file": "network/configs/web-s.cfg",
+      "interfaces": [
+        "GigabitEthernet0/0"
+      ],
+      "ip": "10.10.50.10",
+      "prefix_length": 24,
+      "gateway": "10.10.50.1",
+      "zone": "DMZ",
+      "model_note": "Cisco IOS stand-in; not an application server simulation",
+      "model_type": "cisco_ios_endpoint_standin"
+    }
+  ]
+}

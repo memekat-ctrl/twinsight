@@ -1,0 +1,53 @@
+{
+  "id": "cis-fortigate-7.0.x-v1.4.1",
+  "publisher": "Center for Internet Security",
+  "title": "CIS Fortinet FortiGate 7.0.x Benchmark",
+  "version": "v1.4.1",
+  "source": "https://www.cisecurity.org/benchmark/fortinet",
+  "target_technology": "FortiOS 7.2.0 or above; the benchmark states it was tested against FortiOS 7.2.6 (printed page 8).",
+  "note": "Reference entries only: recommendation identifiers, short titles, profile level, assessment status and printed page numbers. The benchmark's audit and remediation text is not reproduced here or anywhere in TwinSight; consult the benchmark document itself. The document must not be hosted or redistributed by this application.",
+  "recommendations": {
+    "2.1.7": {
+      "title": "Disable USB firmware and configuration installation",
+      "level": 2,
+      "assessment": "Automated",
+      "pages": "38-39"
+    },
+    "2.1.9": {
+      "title": "Enable global strong encryption",
+      "level": 2,
+      "assessment": "Automated",
+      "pages": "42-43"
+    },
+    "2.2.2": {
+      "title": "Administrator password retries and lockout time",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "55-56"
+    },
+    "2.4.4": {
+      "title": "Administrative idle timeout",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "76-77"
+    },
+    "2.4.5": {
+      "title": "Only encrypted administrative access channels",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "78-79"
+    },
+    "3.2": {
+      "title": "Policies do not use ALL as the service",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "101-102"
+    },
+    "2.2.1": {
+      "title": "Password policy enabled with complexity, expiry and reuse restrictions",
+      "level": 1,
+      "assessment": "Automated",
+      "pages": "51-54"
+    }
+  }
+}

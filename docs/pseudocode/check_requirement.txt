@@ -1,0 +1,18 @@
+procedure CHECK_REQUIREMENT(requirement, flows)
+  allow <- requirement.expected = "allow"
+  failed <- {} ; unknown <- {}
+  for each flow in flows
+    d <- dispositions(flow)                    -- what the engine said happened
+    if d is empty then unknown <- unknown + flow
+    else if (allow and d != {ACCEPTED}) or (not allow and d meets SUCCESS)
+      then failed <- failed + flow
+  status <- "fail" if failed not empty, else "unknown" if unknown not empty, else "pass"
+  if not allow and status = "pass"
+    if some flow was not stopped by a DENIED disposition
+      then note "stopped by something other than a firewall policy"
+  for each flow in failed
+    entry <- ASK_ENGINE_DECIDING_ENTRY(flow)   -- kept only if it agrees with the trace
+    evidence <- MATCH(entry, uploaded configuration)   -- ACL line, or FortiOS policy
+    if FortiOS and a later policy would allow the flow then evidence <- policy-order fault
+  findings <- GROUP(failed, by device and deciding rule)   -- one finding per cause
+  return status, findings, notes

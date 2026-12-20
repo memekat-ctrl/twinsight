@@ -1,0 +1,78 @@
+{
+  "package_name": "TwinSight_Physical_Lab_PolicyOrder_02",
+  "manifest_name": "Physical lab - FW1 policy-order fault 02 (scoped lab configurations; compliance and network input)",
+  "scenario": "FW1 policy-order fault: FW1 export with the broad deny policy 1 ordered before the lab policy 2; FW2 unchanged hardened export; expectations in scenario.json",
+  "base_package": "snapshot-17-v0",
+  "devices": [
+    {
+      "asset_id": "ts-fw1",
+      "export": "snapshot-17-v0/evidence/raw/TS-FW1_Policy_Order.conf",
+      "output": "network/configs/ts-fw1.cfg",
+      "proven_engine_copy": "snapshot-17-v0/network/configs/ts-fw1.cfg",
+      "source_relationship": "The export is the only recorded source for this scenario: no full-settings capture was collected for the policy-order state, and the hardened scenario's captures are NOT borrowed (they describe a different configuration state, conf_file_ver differs). Settings a `show` export omits because they hold default values (admintimeout, admin-lockout-threshold, strong-crypto, auto-install) are therefore absent and reported as not stated / Unknown."
+    },
+    {
+      "asset_id": "ts-fw2",
+      "export": "snapshot-17-v0/evidence/raw/TS-FW2_hardened.conf",
+      "output": "network/configs/ts-fw2.cfg",
+      "proven_engine_copy": "snapshot-17-v0/network/configs/ts-fw2.cfg",
+      "source_relationship": "Export only (the same hardened FW2 export as the hardened scenario, byte-identical by hash). Its full-settings capture is deliberately not joined here so that both firewalls of this scenario rest on the same kind of source; the four default-valued settings are absent and reported as Unknown."
+    }
+  ],
+  "cisco": [
+    {
+      "asset_id": "ts-sw1",
+      "source": "snapshot-17-v0/network/configs/ts-sw1.cfg",
+      "output": "network/configs/ts-sw1.cfg"
+    }
+  ],
+  "copy": [
+    "network/configs/lab-client.cfg",
+    "network/configs/lab-server.cfg",
+    "network/batfish/layer1_topology.json",
+    "requirements.json",
+    "evidence/services.json",
+    "evidence/interfaces.json",
+    "scenario.json"
+  ],
+  "evidence_raw": [
+    "snapshot-17-v0/evidence/raw/TwinSight_Clean_Client_20261126_094748.txt",
+    "snapshot-17-v0/evidence/raw/TwinSight_SERVER_20261124_154230.txt",
+    "snapshot-17-v0/evidence/raw/client-policy1_b4.txt"
+  ],
+  "retention": {
+    "system_global_keys": [
+      "hostname",
+      "admintimeout",
+      "admin-lockout-threshold",
+      "admin-lockout-duration",
+      "strong-crypto"
+    ],
+    "system_global_basis": "hostname is read by the forwarding model; the other four are the system-global settings assessed by the selected FortiOS 6.0 CIS controls (2.1.9, 2.2.2, 2.4.4) and each has a verified preparation rule",
+    "interface_scope": "all",
+    "lab_interfaces": [
+      "wan1",
+      "internal1"
+    ]
+  },
+  "expected_engine_additions_basis": "Two groups. (1) The two interface entries the proven analysis copy left out (dmz, ssl.root): every line form is in the public FortiOS grammar (Fortios_interface.g4: vdom, ip, type physical|tunnel, alias, snmp-index) and no lab flow or cable touches them. (2) The `config system admin` block: the engine's lexer discards it without a warning (ENGINE_IGNORED_SECTIONS, FortiosLexer.g4 ADMIN rule), so its lines reach the engine copy but are never read; its only secret is replaced by the marker.",
+  "expected_engine_additions": [
+    "^edit \"(dmz|ssl\\.root)\"$",
+    "^set vdom \"root\"$",
+    "^set ip 10\\.10\\.10\\.1 255\\.255\\.255\\.0$",
+    "^set type (physical|tunnel)$",
+    "^set snmp-index [35]$",
+    "^set alias \"SSL VPN interface\"$",
+    "^next$",
+    "^config system admin$",
+    "^edit \"admin\"$",
+    "^set accprofile \"super_admin\"$",
+    "^config gui-dashboard$",
+    "^edit [0-9]+$",
+    "^set name \"Main\"$",
+    "^config widget$",
+    "^set (type|x-pos|y-pos|width|height) [A-Za-z0-9-]+$",
+    "^set password ENC REDACTED_SECRET$"
+  ],
+  "readme": "PHYSICAL LAB - FW1 POLICY-ORDER FAULT 02\nScoped lab configurations reconstructed from recorded sources. Compliance AND network input.\n\nScenario: FW1 export TS-FW1_Policy_Order.conf (broad policy 1 ordered before lab policy 2); FW2 export\nTS-FW2_hardened.conf. Expected requirement results are in scenario.json (LAB-HTTP-01 and LAB-PING-01\nfail, the others pass); they describe the intended fault, not a fresh physical measurement.\n\nnetwork/configs/ts-fw1.cfg and ts-fw2.cfg are the ONE authoritative configuration per device in this\npackage: the Compliance page reads them as uploaded, the forwarding analysis derives its prepared copy\nfrom them at run time, and candidates, Apply and rollback copy them with the twin version. They are\nNOT complete FortiGate exports and NOT device restore files: PACKAGE_PROVENANCE.md and\ntransformations.json list every retained line's source, every omitted range (hash and reason) and\nevery redaction.\n\nSources: the two show exports ONLY. No console capture exists for this state and none is borrowed\nfrom the hardened scenario, so settings a show export omits at their default value (admintimeout,\nadmin-lockout-threshold, strong-crypto, auto-install) are absent and reported as Unknown.\n\nSecrets: administrator and switch password hashes are replaced by REDACTED_SECRET; certificate and\nkey sections are omitted. The unredacted exports and console logs are NOT in this package.\n\nFirmware: FortiOS 6.0.3 build0200 (header); the FortiOS 6.0 profile applies selected CIS FortiGate\ncontrols verified against the 6.0 documentation. Switch, endpoint stand-ins, cabling, requirements\nand service/link records are copied unchanged from the earlier policy-order package; their dates\nare historical. manifest snapshot_at is the build time of this package.\n"
+}

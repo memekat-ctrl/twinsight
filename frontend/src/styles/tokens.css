@@ -1,0 +1,28 @@
+/* TwinSight design tokens: charcoal surfaces with lilac accents. */
+:root {
+  color-scheme: dark;
+  --accent-rgb: 196 161 245;
+  --accent-soft: #342b43;
+  --accent-hover: #d3b8ff;
+  --bg: #141519;          /* page */
+  --surface: #1d1e24;     /* panels */
+  --surface-raised: #25262e;
+  --line: #343741;        /* borders and dividers */
+  --text: #dfe5ef;
+  --text-muted: #98a2b3;  /* readable secondary text on dark surfaces */
+  --accent: #c4a1f5;      /* buttons, links, the active page */
+  --accent-deep: #a783df; /* the logo's outline, focus rings */
+  --on-accent: #101419;
+  /* status: always shown with an icon AND a word, never colour alone */
+  --pass: #7de2d1;
+  --fail: #ff6666;
+  --warn: #ffce7a;
+  --unknown: #98a2b3;
+
+  --font-sans: "IBM Plex Sans", system-ui, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --sidebar-width: 232px;
+}

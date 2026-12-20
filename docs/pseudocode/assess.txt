@@ -1,0 +1,12 @@
+procedure ASSESS(groups, new_findings, target, after, after_coverage)
+  faults   <- new_findings with class in {fault, recorded}      -- proven by the analysis
+  concerns <- new_findings with class in {concern, static_gap}  -- not proven
+  side_effects <- groups.newly_failing or groups.newly_unknown
+                  or groups.now_failing_was_unknown or faults not empty
+  target_pass <- target not empty and after[r] = "pass" for every r in target
+  projected   <- { r in target : after[r] = "pass" and after_coverage[r] = "projected" }
+  if not target_pass            then verdict <- FIX_INCOMPLETE
+  else if side_effects          then verdict <- FIX_HAS_SIDE_EFFECTS
+  else if concerns or projected then verdict <- FIX_NEEDS_REVIEW
+  else                               verdict <- FIX_WORKS
+  return verdict, target result, projected, faults, concerns

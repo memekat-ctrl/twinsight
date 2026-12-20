@@ -1,0 +1,69 @@
+{
+  "package_name": "TwinSight_Physical_Lab_Compliance_05",
+  "manifest_name": "Physical lab - hardened baseline 05 (scoped lab configurations; compliance and network input)",
+  "scenario": "hardened baseline: both FortiGates after the Nov 2026 hardening; FW1 policy order 2 then 1 (lab policy first)",
+  "base_package": "TwinSight_Physical_Lab_Network_04",
+  "devices": [
+    {
+      "asset_id": "ts-fw1",
+      "export": "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW1_hardened.conf",
+      "capture": "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW1_full_settings.txt",
+      "output": "network/configs/ts-fw1.cfg",
+      "proven_engine_copy": "TwinSight_Physical_Lab_Network_04/network/configs/ts-fw1.cfg",
+      "source_relationship": "The export and the capture were collected separately on the same device; no collection timestamps exist (device clock at year 2000). They are joined because the capture's `show system interface` and `show firewall policy` output is identical to the export's sections (same entries, same UUIDs, same order) and every key the two print in common agrees. This is a documented reconstruction, not one simultaneous export."
+    },
+    {
+      "asset_id": "ts-fw2",
+      "export": "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW2_hardened.conf",
+      "capture": "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW2_full_settings.txt",
+      "output": "network/configs/ts-fw2.cfg",
+      "proven_engine_copy": "TwinSight_Physical_Lab_Network_04/network/configs/ts-fw2.cfg",
+      "source_relationship": "The export and the capture were collected separately on the same device; no collection timestamps exist (device clock at year 2000). They are joined because the capture's `show system interface` and `show firewall policy` output is identical to the export's sections (same entries, same UUIDs, same order) and every key the two print in common agrees. This is a documented reconstruction, not one simultaneous export."
+    }
+  ],
+  "cisco": [
+    {
+      "asset_id": "ts-sw1",
+      "source": "TwinSight_Physical_Lab_Network_04/network/configs/ts-sw1.cfg",
+      "output": "network/configs/ts-sw1.cfg"
+    }
+  ],
+  "copy": [
+    "network/configs/lab-client.cfg",
+    "network/configs/lab-server.cfg",
+    "network/batfish/layer1_topology.json",
+    "requirements.json",
+    "evidence/services.json",
+    "evidence/interfaces.json"
+  ],
+  "evidence_raw": [
+    "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW1_full_settings.txt",
+    "TwinSight_Physical_Lab_Network_04/evidence/raw/TS-FW2_full_settings.txt"
+  ],
+  "retention": {
+    "system_global_keys": ["hostname", "admintimeout", "admin-lockout-threshold", "admin-lockout-duration", "strong-crypto"],
+    "system_global_basis": "hostname is read by the forwarding model; the other four are the system-global settings assessed by the selected FortiOS 6.0 CIS controls (2.1.9, 2.2.2, 2.4.4) and each has a verified preparation rule",
+    "interface_scope": "all",
+    "lab_interfaces": ["wan1", "internal1"]
+  },
+  "expected_engine_additions_basis": "Two groups. (1) The two interface entries the proven analysis copy left out (dmz, ssl.root): every line form is in the public FortiOS grammar (Fortios_interface.g4: vdom, ip, type physical|tunnel, alias, snmp-index) and no lab flow or cable touches them. (2) The `config system admin` block: the engine's lexer discards it without a warning (ENGINE_IGNORED_SECTIONS, FortiosLexer.g4 ADMIN rule), so its lines reach the engine copy but are never read; its only secret is replaced by the marker.",
+  "expected_engine_additions": [
+    "^edit \"(dmz|ssl\\.root)\"$",
+    "^set vdom \"root\"$",
+    "^set ip 10\\.10\\.10\\.1 255\\.255\\.255\\.0$",
+    "^set type (physical|tunnel)$",
+    "^set snmp-index [35]$",
+    "^set alias \"SSL VPN interface\"$",
+    "^next$",
+    "^config system admin$",
+    "^edit \"admin\"$",
+    "^set accprofile \"super_admin\"$",
+    "^config gui-dashboard$",
+    "^edit [0-9]+$",
+    "^set name \"Main\"$",
+    "^config widget$",
+    "^set (type|x-pos|y-pos|width|height) [A-Za-z0-9-]+$",
+    "^set password ENC REDACTED_SECRET$"
+  ],
+  "readme": "PHYSICAL LAB - HARDENED BASELINE 05\nScoped lab configurations reconstructed from recorded sources. Compliance AND network input.\n\nnetwork/configs/ts-fw1.cfg and ts-fw2.cfg are the ONE authoritative configuration per device in\nthis package: the Compliance page reads them as uploaded, the forwarding analysis derives its own\nprepared copy from them at run time (management lines blanked, line numbers kept), and candidates,\nApply and rollback copy them with the twin version. They are NOT complete FortiGate exports and NOT\ndevice restore files: PACKAGE_PROVENANCE.md and transformations.json list every retained line's\nsource (file, hash, line), every omitted source range (hash and reason) and every redaction.\n\nSources: TS-FW1_hardened.conf / TS-FW2_hardened.conf (show exports) joined with the\nTS-FW*_full_settings.txt console captures (show full-configuration system global / auto-install,\nshow system password-policy / interface, show firewall policy). The two were not collected at the\nsame moment; they are joined because their interface and policy tables are identical and every\nshared key agrees (checked by the builder, which stops on any disagreement).\n\nSecrets: administrator password hashes and switch password hashes are replaced by REDACTED_SECRET;\ncertificate and key sections are omitted. The unredacted exports and console logs are NOT in this\npackage; keep them private (the earlier Network_03/04 packages hold them).\n\nFirmware: FortiOS 6.0.3 build0200 (header). The FortiOS 6.0 profile applies selected CIS FortiGate\ncontrols verified against the 6.0 documentation; no 7.x benchmark applicability is claimed.\nSettings that no recorded source states (for example the password policy's apply-to, expiry and\nreuse options, allowaccess on interfaces that print none) stay absent and are reported as Unknown.\n\nSwitch, endpoint stand-ins, cabling, requirements and service/link records are copied unchanged from\nNetwork_04; their dates (Nov 24/26) are historical and not fresh proof of the live network.\nmanifest snapshot_at is the build time of this package.\n"
+}

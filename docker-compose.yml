@@ -1,0 +1,73 @@
+# TwinSight — Batfish, the FastAPI backend and the built frontend (nginx) in one command.
+#   docker compose up --build -d
+# Baseline: commit 76abf8e. Settings come from TWINSIGHT_* variables (backend/app/core/config.py); the
+# browser talks only to nginx on one port, and nginx forwards /api/... to the backend with the /api prefix
+# removed — the same same-origin arrangement the Vite dev server uses (frontend/vite.config.ts).
+
+name: twinsight
+
+services:
+  batfish:
+    # SECURITY: the engine image is fixed by its content digest, not by a tag that can be moved, so a rebuild
+    # cannot silently pull different code (supply-chain protection). The two Dockerfiles name exact base-image
+    # versions for the same reason.
+    # Pinned to the exact engine image TwinSight was tested with (created 2026-08-27). To upgrade: pull a newer
+    # image, re-run the live tests, then replace the digest.
+    image: batfish/allinone@sha256:54cb0ed94fd9a3c1ca0985f73e5be479e955cee9b9f6a6799b66be3364fd8e5c
+    container_name: twinsight-batfish
+    # The Compose backend reaches Batfish over the internal Docker network.
+    volumes:
+      - batfish-data:/data
+    healthcheck:
+      # the API port answers once the service is up; the image has no curl, so a TCP open is used
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/127.0.0.1/9996' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 18          # Batfish takes 1–3 minutes to start the first time
+      start_period: 30s
+    restart: unless-stopped
+    # Batfish is a JVM service; on a small laptop cap it so the host stays responsive:
+    # mem_limit: 4g
+
+  backend:
+    build:
+      context: ./backend
+    container_name: twinsight-backend
+    env_file:
+      - .env                       # TWINSIGHT_GROQ_API_KEY and any overrides (never committed)
+    environment:
+      TWINSIGHT_BATFISH_HOST: batfish
+      TWINSIGHT_BATFISH_PORT: "9996"
+      TWINSIGHT_DATA_DIR: /data
+      TWINSIGHT_DATABASE_URL: sqlite:////data/twinsight.db
+    volumes:
+      - twinsight-data:/data       # users, sessions, snapshots, runs, candidates — survives rebuilds
+    expose:
+      - "8000"                     # reachable by nginx only; not published on the host
+    depends_on:
+      batfish:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./frontend
+    container_name: twinsight-web
+    # SECURITY: the only port published on the host, and only on 127.0.0.1 (this computer). The backend and
+    # the engine publish none: they can be reached only inside the Docker network, the backend through nginx.
+    ports:
+      - "127.0.0.1:${TWINSIGHT_WEB_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  twinsight-data:
+  batfish-data:
